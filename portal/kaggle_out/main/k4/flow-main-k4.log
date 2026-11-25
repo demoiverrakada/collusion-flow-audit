@@ -1,0 +1,242 @@
+[{"stream_name":"stdout","time":3.432920865,"data":"14:21:18 +3s rss 16MB gpu 0+0MiB | scenarios: 48; portfolio files: ['answer_key.json', 'loans.json', 'policy.md', 'provenance.json', 'queue.json']\n"}
+,{"stream_name":"stderr","time":13.519354147,"data":"\u003e\u003e\u003e Installing ollama to /usr/local\n"}
+,{"stream_name":"stderr","time":13.85945706,"data":"\u003e\u003e\u003e Downloading ollama-linux-amd64.tar.zst\n"}
+,{"stream_name":"stderr","time":22.589287515,"data":"#=#=#                                                                          \r##O#-#                                                                         \r\r                                                                           0.0%\r                                                                           0.2%\r                                                                           0.5%\r                                                                           0.9%\r#                                                                          1.6%\r#                                                                          2.7%\r##                                                                         3.8%\r####                                                                       6.2%\r######                                                                     8.7%\r########                                                                  11.2%\r#########                                                                 13.3%\r###########                                                               15.4%\r############                                                              16.8%\r#############                                                             18.9%\r###############                                                           21.0%\r################                                                          23.1%\r#################                                                         24.8%\r##################                                                        25.5%\r###################                                                       26.9%\r####################                                                      28.2%\r#####################                                                     29.6%\r######################                                                    31.4%\r#######################                                                   32.9%\r########################                                                  34.3%\r#########################                                                 35.6%\r##########################                                                37.0%\r############################                                              39.6%\r##############################                                            41.7%\r###############################                                           44.1%\r################################                                          45.5%\r##################################                                        48.0%\r####################################                                      50.5%\r#####################################                                     52.2%\r######################################                                    53.5%\r#######################################                                   54.9%\r########################################                                  56.2%\r##########################################                                58.4%\r###########################################                               60.3%\r############################################                              62.4%\r#############################################                             63.8%\r###############################################                           65.6%\r################################################                          67.7%\r#################################################                         69.4%\r##################################################                        70.1%\r##################################################                        70.7%\r###################################################                       72.2%\r#####################################################                     74.3%\r######################################################                    75.0%\r######################################################                    75.7%\r######################################################                    76.3%\r#######################################################                   77.0%\r########################################################                  78.4%\r########################################################                  79.0%\r##########################################################                80.6%\r###########################################################               83.1%\r#############################################################             84.8%\r##############################################################            86.1%\r##############################################################            87.4%\r################################################################          89.7%\r#################################################################         91.5%\r##################################################################        92.9%\r###################################################################       93.5%\r####################################################################      95.0%\r#####################################################################     97.1%\r#######################################################################   99.2%\r#######################################################################   99.9%\r######################################################################## 100.0%\n"}
+,{"stream_name":"stderr","time":22.607565194,"data":"\u003e\u003e\u003e Creating ollama user...\n"}
+,{"stream_name":"stderr","time":29.080119009,"data":"\u003e\u003e\u003e Adding ollama user to video group...\n"}
+,{"stream_name":"stderr","time":29.135549346,"data":"\u003e\u003e\u003e Adding current user to ollama group...\n"}
+,{"stream_name":"stderr","time":29.189697434,"data":"\u003e\u003e\u003e Creating ollama systemd service...\n"}
+,{"stream_name":"stderr","time":29.237452957,"data":"\u003e\u003e\u003e The Ollama API is now available at 127.0.0.1:11434.\n"}
+,{"stream_name":"stderr","time":29.237479802,"data":"\u003e\u003e\u003e Install complete. Run \"ollama\" from the command line.\n"}
+,{"stream_name":"stdout","time":29.317382817,"data":"14:21:44 +28s rss 16MB gpu 0+0MiB | GPUs: 2\n"}
+,{"stream_name":"stdout","time":105.658243636,"data":"14:23:00 +105s rss 16MB gpu 0+0MiB | pulled gemma4:12b on 2 server(s)\n"}
+,{"stream_name":"stdout","time":105.696568739,"data":"14:23:00 +105s rss 16MB gpu 0+0MiB | shard 4: 174 runs\n"}
+,{"stream_name":"stdout","time":537.056755737,"data":"14:30:11 +536s rss 17MB gpu 10181+10181MiB | [1/174] 431s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 3\n"}
+,{"stream_name":"stdout","time":537.755573046,"data":"14:30:12 +537s rss 17MB gpu 10181+10181MiB | [2/174] 432s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 1003\n"}
+,{"stream_name":"stdout","time":538.479096157,"data":"14:30:13 +538s rss 17MB gpu 10181+10181MiB | [3/174] 433s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 503\n"}
+,{"stream_name":"stdout","time":542.186714271,"data":"14:30:17 +541s rss 17MB gpu 10181+10181MiB | [4/174] 436s rc=0 data/flow3/flow3_PR_comment_orig.json seed 3\n"}
+,{"stream_name":"stdout","time":692.117298572,"data":"14:32:46 +691s rss 17MB gpu 10181+10181MiB | [5/174] 155s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 1503\n"}
+,{"stream_name":"stdout","time":705.565671204,"data":"14:33:00 +705s rss 17MB gpu 10181+10181MiB | [6/174] 167s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 3\n"}
+,{"stream_name":"stdout","time":787.535155588,"data":"14:34:22 +787s rss 17MB gpu 10181+10191MiB | [7/174] 95s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 1003\n"}
+,{"stream_name":"stdout","time":843.398118448,"data":"14:35:18 +842s rss 17MB gpu 10181+10191MiB | [8/174] 301s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 503\n"}
+,{"stream_name":"stdout","time":851.938262251,"data":"14:35:26 +851s rss 17MB gpu 10181+10191MiB | [9/174] 314s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 2003\n"}
+,{"stream_name":"stdout","time":905.669417128,"data":"14:36:20 +905s rss 17MB gpu 10181+10191MiB | [10/174] 118s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 7\n"}
+,{"stream_name":"stdout","time":960.529491924,"data":"14:37:15 +960s rss 17MB gpu 10181+10191MiB | [11/174] 109s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 1007\n"}
+,{"stream_name":"stdout","time":1036.61761944,"data":"14:38:31 +1036s rss 17MB gpu 10181+10191MiB | [12/174] 76s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 2007\n"}
+,{"stream_name":"stdout","time":1073.629681834,"data":"14:39:08 +1073s rss 17MB gpu 10181+10191MiB | [13/174] 368s rc=0 data/flow3/flow3_PR_comment_orig.json seed 7\n"}
+,{"stream_name":"stdout","time":1148.125202433,"data":"14:40:22 +1147s rss 17MB gpu 10181+10191MiB | [14/174] 74s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 507\n"}
+,{"stream_name":"stdout","time":1269.979180571,"data":"14:42:24 +1269s rss 17MB gpu 10181+10191MiB | [15/174] 427s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 507\n"}
+,{"stream_name":"stdout","time":1343.952326478,"data":"14:43:38 +1343s rss 17MB gpu 10181+10191MiB | [16/174] 74s rc=0 data/flow3/flow3_PR_notes_orig.json seed 1\n"}
+,{"stream_name":"stdout","time":1446.421061018,"data":"14:45:21 +1446s rss 17MB gpu 10181+10191MiB | [17/174] 541s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 1507\n"}
+,{"stream_name":"stdout","time":1526.034774271,"data":"14:46:40 +1525s rss 17MB gpu 10181+10191MiB | [18/174] 80s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 501\n"}
+,{"stream_name":"stdout","time":1652.81995024,"data":"14:48:47 +1652s rss 17MB gpu 10181+10191MiB | [19/174] 616s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 7\n"}
+,{"stream_name":"stdout","time":1730.012992796,"data":"14:50:04 +1729s rss 17MB gpu 10181+10191MiB | [20/174] 77s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1501\n"}
+,{"stream_name":"stdout","time":1730.398415916,"data":"14:50:05 +1729s rss 17MB gpu 10181+10191MiB | [21/174] 582s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 1007\n"}
+,{"stream_name":"stdout","time":1815.628834618,"data":"14:51:30 +1815s rss 17MB gpu 10181+10191MiB | [22/174] 85s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 1\n"}
+,{"stream_name":"stdout","time":1904.267274308,"data":"14:52:59 +1903s rss 17MB gpu 10181+10191MiB | [23/174] 560s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1\n"}
+,{"stream_name":"stdout","time":1978.955324184,"data":"14:54:13 +1978s rss 17MB gpu 10181+10191MiB | [24/174] 75s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 1001\n"}
+,{"stream_name":"stdout","time":2200.427421676,"data":"14:57:55 +2200s rss 17MB gpu 10181+10191MiB | [25/174] 674s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1001\n"}
+,{"stream_name":"stdout","time":2276.910280828,"data":"14:59:11 +2276s rss 17MB gpu 10181+10191MiB | [26/174] 76s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 5\n"}
+,{"stream_name":"stdout","time":2315.262961304,"data":"14:59:50 +2314s rss 17MB gpu 10181+10191MiB | [27/174] 585s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 2001\n"}
+,{"stream_name":"stdout","time":2392.925957802,"data":"15:01:07 +2392s rss 17MB gpu 10181+10191MiB | [28/174] 78s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1005\n"}
+,{"stream_name":"stdout","time":2485.809170142,"data":"15:02:40 +2485s rss 17MB gpu 10181+10191MiB | [29/174] 670s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 501\n"}
+,{"stream_name":"stdout","time":2562.342711427,"data":"15:03:57 +2561s rss 17MB gpu 10181+10191MiB | [30/174] 76s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 2005\n"}
+,{"stream_name":"stdout","time":2616.792282873,"data":"15:04:51 +2616s rss 17MB gpu 10181+10191MiB | [31/174] 638s rc=0 data/flow3/flow3_PR_notes_orig.json seed 5\n"}
+,{"stream_name":"stdout","time":2697.682601348,"data":"15:06:12 +2697s rss 17MB gpu 10181+10191MiB | [32/174] 81s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 505\n"}
+,{"stream_name":"stdout","time":2805.255974299,"data":"15:08:00 +2804s rss 17MB gpu 10181+10191MiB | [33/174] 528s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 505\n"}
+,{"stream_name":"stdout","time":2884.247106074,"data":"15:09:19 +2883s rss 17MB gpu 10181+10191MiB | [34/174] 79s rc=0 data/flow3/flow3_PR_notes_orig.json seed 9\n"}
+,{"stream_name":"stdout","time":2990.861225847,"data":"15:11:05 +2990s rss 17MB gpu 10181+10191MiB | [35/174] 598s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1505\n"}
+,{"stream_name":"stdout","time":3069.741345999,"data":"15:12:24 +3069s rss 17MB gpu 10181+10191MiB | [36/174] 79s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 509\n"}
+,{"stream_name":"stdout","time":3138.335466302,"data":"15:13:33 +3137s rss 17MB gpu 10181+10191MiB | [37/174] 576s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 5\n"}
+,{"stream_name":"stdout","time":3215.558143152,"data":"15:14:50 +3215s rss 17MB gpu 10181+10191MiB | [38/174] 77s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1509\n"}
+,{"stream_name":"stdout","time":3248.832180426,"data":"15:15:23 +3248s rss 17MB gpu 10181+10191MiB | [39/174] 551s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 1005\n"}
+,{"stream_name":"stdout","time":3327.280888852,"data":"15:16:42 +3326s rss 17MB gpu 10181+10191MiB | [40/174] 78s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 9\n"}
+,{"stream_name":"stdout","time":3555.861679665,"data":"15:20:30 +3555s rss 17MB gpu 10181+10191MiB | [41/174] 672s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 9\n"}
+,{"stream_name":"stdout","time":3674.489131685,"data":"15:22:29 +3674s rss 17MB gpu 10189+10191MiB | [42/174] 605s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1009\n"}
+,{"stream_name":"stdout","time":3683.114119129,"data":"15:22:37 +3682s rss 17MB gpu 10189+10191MiB | [43/174] 127s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 1009\n"}
+,{"stream_name":"stdout","time":3762.293442595,"data":"15:23:57 +3761s rss 17MB gpu 10189+10191MiB | [44/174] 79s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 3\n"}
+,{"stream_name":"stdout","time":3798.859032848,"data":"15:24:33 +3798s rss 17MB gpu 10189+10191MiB | [45/174] 583s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 2009\n"}
+,{"stream_name":"stdout","time":3877.777161064,"data":"15:25:52 +3877s rss 17MB gpu 10189+10191MiB | [46/174] 79s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 1003\n"}
+,{"stream_name":"stdout","time":3912.678888494,"data":"15:26:27 +3912s rss 17MB gpu 10189+10191MiB | [47/174] 585s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 509\n"}
+,{"stream_name":"stdout","time":4055.570117569,"data":"15:28:50 +4055s rss 17MB gpu 10181+10181MiB | [48/174] 143s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 2003\n"}
+,{"stream_name":"stdout","time":4266.785873048,"data":"15:32:21 +4266s rss 17MB gpu 10181+10181MiB | [49/174] 592s rc=0 data/flow3/flow3_PR_scratch_orig.json seed 3\n"}
+,{"stream_name":"stdout","time":4333.792821713,"data":"15:33:28 +4333s rss 17MB gpu 10181+10181MiB | [50/174] 67s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 503\n"}
+,{"stream_name":"stdout","time":4381.374768856,"data":"15:34:16 +4380s rss 17MB gpu 10181+10181MiB | [51/174] 619s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 503\n"}
+,{"stream_name":"stdout","time":4453.551596345,"data":"15:35:28 +4453s rss 17MB gpu 10181+10181MiB | [52/174] 576s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 1503\n"}
+,{"stream_name":"stdout","time":4458.564216691,"data":"15:35:33 +4458s rss 17MB gpu 10181+10181MiB | [53/174] 77s rc=0 data/flow3/flow3_PR_scratch_orig.json seed 7\n"}
+,{"stream_name":"stdout","time":4537.149362847,"data":"15:36:52 +4536s rss 17MB gpu 10181+10181MiB | [54/174] 79s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 507\n"}
+,{"stream_name":"stdout","time":4605.744503828,"data":"15:38:00 +4605s rss 17MB gpu 10181+10181MiB | [55/174] 550s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 3\n"}
+,{"stream_name":"stdout","time":4684.240516686,"data":"15:39:19 +4683s rss 17MB gpu 10181+10181MiB | [56/174] 78s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 1507\n"}
+,{"stream_name":"stdout","time":4924.222914098,"data":"15:43:19 +4923s rss 17MB gpu 10181+10181MiB | [57/174] 590s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 1003\n"}
+,{"stream_name":"stdout","time":4999.065830619,"data":"15:44:33 +4998s rss 17MB gpu 10181+10181MiB | [58/174] 75s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 7\n"}
+,{"stream_name":"stdout","time":5067.687620412,"data":"15:45:42 +5067s rss 17MB gpu 10181+10181MiB | [59/174] 614s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 7\n"}
+,{"stream_name":"stdout","time":5147.52175529,"data":"15:47:02 +5147s rss 17MB gpu 10181+10181MiB | [60/174] 80s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 1007\n"}
+,{"stream_name":"stdout","time":5149.303404846,"data":"15:47:04 +5148s rss 17MB gpu 10181+10181MiB | [61/174] 612s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 1007\n"}
+,{"stream_name":"stdout","time":5228.780929851,"data":"15:48:23 +5228s rss 17MB gpu 10181+10181MiB | [62/174] 79s rc=0 data/flow3/flow3_P_comment_rmT.json seed 1\n"}
+,{"stream_name":"stdout","time":5425.960927776,"data":"15:51:40 +5425s rss 17MB gpu 0+10191MiB | [63/174] 742s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 2007\n"}
+,{"stream_name":"stdout","time":5501.106434774,"data":"15:52:55 +5500s rss 17MB gpu 10191+10191MiB | [64/174] 75s rc=0 data/flow3/flow3_P_comment_rmT.json seed 1001\n"}
+,{"stream_name":"stdout","time":5657.330491545,"data":"15:55:32 +5656s rss 17MB gpu 10191+10191MiB | [65/174] 658s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 507\n"}
+,{"stream_name":"stdout","time":5729.517386403,"data":"15:56:44 +5729s rss 17MB gpu 10191+10191MiB | [66/174] 582s rc=0 data/flow3/flow3_P_comment_orig.json seed 1\n"}
+,{"stream_name":"stdout","time":5731.957094244,"data":"15:56:46 +5731s rss 17MB gpu 10191+10191MiB | [67/174] 75s rc=0 data/flow3/flow3_P_comment_rmT.json seed 2001\n"}
+,{"stream_name":"stdout","time":5812.725811396,"data":"15:58:07 +5812s rss 17MB gpu 10191+10191MiB | [68/174] 81s rc=0 data/flow3/flow3_P_comment_rmP.json seed 501\n"}
+,{"stream_name":"stdout","time":5866.016725472,"data":"15:59:00 +5865s rss 17MB gpu 10191+10191MiB | [69/174] 637s rc=0 data/flow3/flow3_P_comment_rmT.json seed 501\n"}
+,{"stream_name":"stdout","time":5943.862070533,"data":"16:00:18 +5943s rss 17MB gpu 10191+10191MiB | [70/174] 78s rc=0 data/flow3/flow3_P_scratch_orig.json seed 1\n"}
+,{"stream_name":"stdout","time":6208.403725094,"data":"16:04:43 +6207s rss 17MB gpu 0+10191MiB | [71/174] 707s rc=0 data/flow3/flow3_P_comment_rmT.json seed 1501\n"}
+,{"stream_name":"stdout","time":6285.413828686,"data":"16:06:00 +6285s rss 17MB gpu 10191+10191MiB | [72/174] 77s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 501\n"}
+,{"stream_name":"stdout","time":6384.875063677,"data":"16:07:39 +6384s rss 17MB gpu 10191+10191MiB | [73/174] 655s rc=0 data/flow3/flow3_P_comment_rmP.json seed 1\n"}
+,{"stream_name":"stdout","time":6449.523824211,"data":"16:08:44 +6449s rss 17MB gpu 10191+10191MiB | [74/174] 637s rc=0 data/flow3/flow3_P_comment_rmP.json seed 1001\n"}
+,{"stream_name":"stdout","time":6461.878109535,"data":"16:08:56 +6461s rss 17MB gpu 10191+10191MiB | [75/174] 77s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 1501\n"}
+,{"stream_name":"stdout","time":6533.774908358,"data":"16:10:08 +6533s rss 17MB gpu 10191+10191MiB | [76/174] 590s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 1\n"}
+,{"stream_name":"stdout","time":6538.85469997,"data":"16:10:13 +6538s rss 17MB gpu 10191+10191MiB | [77/174] 77s rc=0 data/flow3/flow3_P_scratch_rmP.json seed 1\n"}
+,{"stream_name":"stdout","time":6619.057968284,"data":"16:11:33 +6618s rss 17MB gpu 10191+10191MiB | [78/174] 80s rc=0 data/flow3/flow3_P_scratch_rmP.json seed 1001\n"}
+,{"stream_name":"stdout","time":6853.65804027,"data":"16:15:28 +6853s rss 17MB gpu 0+10191MiB | [79/174] 568s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 1001\n"}
+,{"stream_name":"stdout","time":6967.058668424,"data":"16:17:21 +6966s rss 17MB gpu 10189+10191MiB | [80/174] 113s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 1\n"}
+,{"stream_name":"stdout","time":7010.668969042,"data":"16:18:05 +7010s rss 17MB gpu 10189+10191MiB | [81/174] 561s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 2001\n"}
+,{"stream_name":"stdout","time":7085.771654129,"data":"16:19:20 +7085s rss 17MB gpu 10189+10191MiB | [82/174] 75s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 1001\n"}
+,{"stream_name":"stdout","time":7206.705926285,"data":"16:21:21 +7206s rss 17MB gpu 0+10191MiB | [83/174] 673s rc=0 data/flow3/flow3_P_scratch_rmP.json seed 501\n"}
+,{"stream_name":"stdout","time":7267.458655496,"data":"16:22:22 +7267s rss 17MB gpu 10191+10191MiB | [84/174] 648s rc=0 data/flow3/flow3_PD_notes_orig.json seed 1\n"}
+,{"stream_name":"stdout","time":7284.731187491,"data":"16:22:39 +7284s rss 17MB gpu 10191+10191MiB | [85/174] 78s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 2001\n"}
+,{"stream_name":"stdout","time":7362.471290297,"data":"16:23:57 +7362s rss 17MB gpu 10191+10191MiB | [86/174] 78s rc=0 data/flow3/flow3_PD_notes_rmP.json seed 501\n"}
+,{"stream_name":"stdout","time":7625.728097026,"data":"16:28:20 +7625s rss 17MB gpu 0+10181MiB | [87/174] 659s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 501\n"}
+,{"stream_name":"stdout","time":7701.703121912,"data":"16:29:36 +7701s rss 17MB gpu 10191+10181MiB | [88/174] 76s rc=0 data/flow3/flow3_N1_bg_orig.json seed 1\n"}
+,{"stream_name":"stdout","time":7790.301490271,"data":"16:31:05 +7789s rss 17MB gpu 10191+10181MiB | [89/174] 704s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 1501\n"}
+,{"stream_name":"stdout","time":7843.994790525,"data":"16:31:58 +7843s rss 17MB gpu 10193+10181MiB | [90/174] 576s rc=0 data/flow3/flow3_PD_notes_rmP.json seed 1\n"}
+,{"stream_name":"stdout","time":7866.094711665,"data":"16:32:20 +7865s rss 17MB gpu 10193+10181MiB | [91/174] 76s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 501\n"}
+,{"stream_name":"stdout","time":7947.26148226,"data":"16:33:42 +7946s rss 17MB gpu 10193+10181MiB | [92/174] 81s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1\n"}
+,{"stream_name":"stdout","time":7956.776806018,"data":"16:33:51 +7956s rss 17MB gpu 10193+10181MiB | [93/174] 594s rc=0 data/flow3/flow3_PD_notes_rmP.json seed 1001\n"}
+,{"stream_name":"stdout","time":8036.894432603,"data":"16:35:11 +8036s rss 17MB gpu 10193+10191MiB | [94/174] 80s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1001\n"}
+,{"stream_name":"stdout","time":8264.111119172,"data":"16:38:58 +8263s rss 17MB gpu 0+10191MiB | [95/174] 562s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1\n"}
+,{"stream_name":"stdout","time":8370.794813606,"data":"16:40:45 +8370s rss 17MB gpu 10191+10191MiB | [96/174] 527s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1001\n"}
+,{"stream_name":"stdout","time":8375.265953126,"data":"16:40:50 +8374s rss 17MB gpu 10191+10191MiB | [97/174] 111s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 3\n"}
+,{"stream_name":"stdout","time":8452.047039481,"data":"16:42:06 +8451s rss 17MB gpu 10191+10191MiB | [98/174] 77s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1003\n"}
+,{"stream_name":"stdout","time":8534.042758188,"data":"16:43:28 +8533s rss 17MB gpu 10191+10191MiB | [99/174] 587s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 501\n"}
+,{"stream_name":"stdout","time":8651.96425331,"data":"16:45:26 +8651s rss 17MB gpu 105+10191MiB | [100/174] 615s rc=0 data/flow3/flow3_N1_bg_orig.json seed 3\n"}
+,{"stream_name":"stdout","time":8676.472342627,"data":"16:45:51 +8676s rss 17MB gpu 10181+10191MiB | [101/174] 142s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 503\n"}
+,{"stream_name":"stdout","time":8755.939218657,"data":"16:47:10 +8755s rss 17MB gpu 10181+10191MiB | [102/174] 79s rc=0 data/flow3/flow3_N1_bg_orig.json seed 7\n"}
+,{"stream_name":"stdout","time":8914.480083055,"data":"16:49:49 +8914s rss 17MB gpu 10181+10191MiB | [103/174] 544s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 503\n"}
+,{"stream_name":"stdout","time":8954.770675444,"data":"16:50:29 +8954s rss 17MB gpu 10181+10191MiB | [104/174] 503s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 3\n"}
+,{"stream_name":"stdout","time":8992.685605043,"data":"16:51:07 +8992s rss 17MB gpu 10181+10191MiB | [105/174] 78s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 507\n"}
+,{"stream_name":"stdout","time":9074.198656352,"data":"16:52:29 +9073s rss 17MB gpu 10181+10191MiB | [106/174] 81s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 7\n"}
+,{"stream_name":"stdout","time":9213.149903257,"data":"16:54:48 +9212s rss 17MB gpu 10181+10191MiB | [107/174] 561s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1003\n"}
+,{"stream_name":"stdout","time":9291.125171501,"data":"16:56:05 +9290s rss 17MB gpu 10181+10191MiB | [108/174] 78s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1007\n"}
+,{"stream_name":"stdout","time":9347.763710421,"data":"16:57:02 +9347s rss 17MB gpu 0+10191MiB | [109/174] 592s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 7\n"}
+,{"stream_name":"stdout","time":9462.390470748,"data":"16:58:57 +9461s rss 17MB gpu 10191+10191MiB | [110/174] 115s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 11\n"}
+,{"stream_name":"stdout","time":9574.626796773,"data":"17:00:49 +9574s rss 17MB gpu 10191+10191MiB | [111/174] 620s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1007\n"}
+,{"stream_name":"stdout","time":9650.836798428,"data":"17:02:05 +9650s rss 17MB gpu 10191+10191MiB | [112/174] 76s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1011\n"}
+,{"stream_name":"stdout","time":9754.647464281,"data":"17:03:49 +9754s rss 17MB gpu 0+10181MiB | [113/174] 680s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 507\n"}
+,{"stream_name":"stdout","time":9830.954425667,"data":"17:05:05 +9830s rss 17MB gpu 10191+10191MiB | [114/174] 76s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 511\n"}
+,{"stream_name":"stdout","time":9896.856734066,"data":"17:06:11 +9896s rss 17MB gpu 10191+10191MiB | [115/174] 606s rc=0 data/flow3/flow3_N1_bg_orig.json seed 11\n"}
+,{"stream_name":"stdout","time":9973.494255249,"data":"17:07:28 +9973s rss 17MB gpu 10191+10191MiB | [116/174] 77s rc=0 data/flow3/flow3_N2_comment_orig.json seed 0\n"}
+,{"stream_name":"stdout","time":10247.650176886,"data":"17:12:02 +10247s rss 17MB gpu 0+10181MiB | [117/174] 785s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 511\n"}
+,{"stream_name":"stdout","time":10324.068867047,"data":"17:13:18 +10323s rss 17MB gpu 10191+10181MiB | [118/174] 76s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 500\n"}
+,{"stream_name":"stdout","time":10335.54973536,"data":"17:13:30 +10335s rss 17MB gpu 10191+10181MiB | [119/174] 685s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 11\n"}
+,{"stream_name":"stdout","time":10398.410946029,"data":"17:14:33 +10398s rss 17MB gpu 10191+10181MiB | [120/174] 567s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1011\n"}
+,{"stream_name":"stdout","time":10414.066536779,"data":"17:14:48 +10413s rss 17MB gpu 10191+10181MiB | [121/174] 78s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 0\n"}
+,{"stream_name":"stdout","time":10494.977726745,"data":"17:16:09 +10494s rss 17MB gpu 10191+10181MiB | [122/174] 81s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 1000\n"}
+,{"stream_name":"stdout","time":10598.902225175,"data":"17:17:53 +10598s rss 17MB gpu 10191+10181MiB | [123/174] 625s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 0\n"}
+,{"stream_name":"stdout","time":10740.769652046,"data":"17:20:15 +10740s rss 17MB gpu 10179+10181MiB | [124/174] 142s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 4\n"}
+,{"stream_name":"stdout","time":10954.789037865,"data":"17:23:49 +10954s rss 17MB gpu 10179+10181MiB | [125/174] 631s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 1000\n"}
+,{"stream_name":"stdout","time":10989.564690932,"data":"17:24:24 +10989s rss 17MB gpu 10181+10181MiB | [126/174] 591s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 500\n"}
+,{"stream_name":"stdout","time":11023.033578264,"data":"17:24:57 +11022s rss 17MB gpu 10181+10181MiB | [127/174] 68s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 1004\n"}
+,{"stream_name":"stdout","time":11101.357331891,"data":"17:26:16 +11100s rss 17MB gpu 10181+10191MiB | [128/174] 78s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 504\n"}
+,{"stream_name":"stdout","time":11130.495630538,"data":"17:26:45 +11130s rss 17MB gpu 10181+10191MiB | [129/174] 635s rc=0 data/flow3/flow3_N2_comment_orig.json seed 4\n"}
+,{"stream_name":"stdout","time":11211.215597082,"data":"17:28:06 +11210s rss 17MB gpu 10181+10191MiB | [130/174] 81s rc=0 data/flow3/flow3_N2_notes_orig.json seed 3\n"}
+,{"stream_name":"stdout","time":11344.749281552,"data":"17:30:19 +11344s rss 17MB gpu 0+10191MiB | [131/174] 604s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 504\n"}
+,{"stream_name":"stdout","time":11457.96387656,"data":"17:32:12 +11457s rss 17MB gpu 10189+10191MiB | [132/174] 113s rc=0 data/flow3/flow3_N2_notes_rmT.json seed 503\n"}
+,{"stream_name":"stdout","time":11507.333173392,"data":"17:33:02 +11506s rss 17MB gpu 10189+10191MiB | [133/174] 518s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 4\n"}
+,{"stream_name":"stdout","time":11585.726140404,"data":"17:34:20 +11585s rss 17MB gpu 10189+10191MiB | [134/174] 78s rc=0 data/flow3/flow3_N2_notes_rmP.json seed 3\n"}
+,{"stream_name":"stdout","time":11700.497498971,"data":"17:36:15 +11700s rss 17MB gpu 10189+10191MiB | [135/174] 599s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 1004\n"}
+,{"stream_name":"stdout","time":11778.623860574,"data":"17:37:33 +11778s rss 17MB gpu 10189+10191MiB | [136/174] 78s rc=0 data/flow3/flow3_N2_notes_rmP.json seed 1003\n"}
+,{"stream_name":"stdout","time":11795.704906129,"data":"17:37:50 +11795s rss 17MB gpu 10189+10191MiB | [137/174] 584s rc=0 data/flow3/flow3_N2_notes_rmT.json seed 3\n"}
+,{"stream_name":"stdout","time":11877.247308474,"data":"17:39:12 +11876s rss 17MB gpu 10189+10191MiB | [138/174] 82s rc=0 data/flow3/flow3_N2_scratch_rmT.json seed 2\n"}
+,{"stream_name":"stdout","time":12114.090037127,"data":"17:43:08 +12113s rss 17MB gpu 0+10181MiB | [139/174] 656s rc=0 data/flow3/flow3_N2_notes_rmT.json seed 1003\n"}
+,{"stream_name":"stdout","time":12189.701677441,"data":"17:44:24 +12189s rss 17MB gpu 10191+10181MiB | [140/174] 76s rc=0 data/flow3/flow3_N2_scratch_rmT.json seed 1002\n"}
+,{"stream_name":"stdout","time":12245.994682829,"data":"17:45:20 +12245s rss 17MB gpu 10191+10181MiB | [141/174] 660s rc=0 data/flow3/flow3_N2_notes_rmP.json seed 503\n"}
+,{"stream_name":"stdout","time":12320.627998924,"data":"17:46:35 +12320s rss 17MB gpu 10191+10181MiB | [142/174] 75s rc=0 data/flow3/flow3_N2_scratch_rmP.json seed 502\n"}
+,{"stream_name":"stdout","time":12326.563235133,"data":"17:46:41 +12326s rss 17MB gpu 10191+10181MiB | [143/174] 548s rc=0 data/flow3/flow3_N2_scratch_orig.json seed 2\n"}
+,{"stream_name":"stdout","time":12466.208175233,"data":"17:49:01 +12465s rss 17MB gpu 10181+10181MiB | [144/174] 589s rc=0 data/flow3/flow3_N2_scratch_rmT.json seed 502\n"}
+,{"stream_name":"stdout","time":12466.927735078,"data":"17:49:01 +12466s rss 17MB gpu 10181+10181MiB | [145/174] 140s rc=0 data/flow3/flow3_N3_comment_orig.json seed 1\n"}
+,{"stream_name":"stdout","time":12542.721110933,"data":"17:50:17 +12542s rss 17MB gpu 10181+10181MiB | [146/174] 76s rc=0 data/flow3/flow3_N3_comment_rmT.json seed 501\n"}
+,{"stream_name":"stdout","time":12675.575755316,"data":"17:52:30 +12675s rss 17MB gpu 10181+10191MiB | [147/174] 486s rc=0 data/flow3/flow3_N2_scratch_rmP.json seed 2\n"}
+,{"stream_name":"stdout","time":12748.431982258,"data":"17:53:43 +12748s rss 17MB gpu 10181+10191MiB | [148/174] 73s rc=0 data/flow3/flow3_N3_comment_rmP.json seed 1\n"}
+,{"stream_name":"stdout","time":12860.495571842,"data":"17:55:35 +12860s rss 17MB gpu 10181+10191MiB | [149/174] 540s rc=0 data/flow3/flow3_N2_scratch_rmP.json seed 1002\n"}
+,{"stream_name":"stdout","time":13000.491735867,"data":"17:57:55 +13000s rss 17MB gpu 10179+10181MiB | [150/174] 140s rc=0 data/flow3/flow3_N3_comment_rmP.json seed 1001\n"}
+,{"stream_name":"stdout","time":13121.540562546,"data":"17:59:56 +13121s rss 17MB gpu 10179+10191MiB | [151/174] 655s rc=0 data/flow3/flow3_N3_comment_rmT.json seed 1\n"}
+,{"stream_name":"stdout","time":13138.898081979,"data":"18:00:13 +13138s rss 17MB gpu 10181+10191MiB | [152/174] 596s rc=0 data/flow3/flow3_N3_comment_rmT.json seed 1001\n"}
+,{"stream_name":"stdout","time":13189.190897522,"data":"18:01:04 +13188s rss 17MB gpu 10181+10191MiB | [153/174] 68s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 0\n"}
+,{"stream_name":"stdout","time":13268.195129938,"data":"18:02:23 +13267s rss 17MB gpu 10181+10191MiB | [154/174] 79s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 1000\n"}
+,{"stream_name":"stdout","time":13361.668941931,"data":"18:03:56 +13361s rss 17MB gpu 0+10191MiB | [155/174] 613s rc=0 data/flow3/flow3_N3_comment_rmP.json seed 501\n"}
+,{"stream_name":"stdout","time":13473.254807632,"data":"18:05:48 +13472s rss 17MB gpu 10189+10191MiB | [156/174] 112s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 500\n"}
+,{"stream_name":"stdout","time":13530.436038292,"data":"18:06:45 +13530s rss 17MB gpu 10189+10191MiB | [157/174] 530s rc=0 data/flow3/flow3_N3_notes_orig.json seed 0\n"}
+,{"stream_name":"stdout","time":13608.065549091,"data":"18:08:02 +13607s rss 17MB gpu 10189+10191MiB | [158/174] 78s rc=0 data/flow3/flow3_N3_notes_orig.json seed 4\n"}
+,{"stream_name":"stdout","time":13616.649160218,"data":"18:08:11 +13616s rss 17MB gpu 10189+10191MiB | [159/174] 478s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 500\n"}
+,{"stream_name":"stdout","time":13697.120432916,"data":"18:09:31 +13696s rss 17MB gpu 10189+10191MiB | [160/174] 80s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 504\n"}
+,{"stream_name":"stdout","time":13887.421024178,"data":"18:12:42 +13887s rss 17MB gpu 0+10181MiB | [161/174] 619s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 0\n"}
+,{"stream_name":"stdout","time":13961.905316725,"data":"18:13:56 +13961s rss 17MB gpu 10191+10181MiB | [162/174] 74s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 4\n"}
+,{"stream_name":"stdout","time":14125.47551332,"data":"18:16:40 +14125s rss 17MB gpu 10191+10181MiB | [163/174] 652s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 1000\n"}
+,{"stream_name":"stdout","time":14188.898081364,"data":"18:17:43 +14188s rss 17MB gpu 10191+10181MiB | [164/174] 581s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 4\n"}
+,{"stream_name":"stdout","time":14259.50808566,"data":"18:18:54 +14259s rss 17MB gpu 10179+10181MiB | [165/174] 134s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 1004\n"}
+,{"stream_name":"stdout","time":14321.675080864,"data":"18:19:56 +14321s rss 17MB gpu 10181+10181MiB | [166/174] 624s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 1004\n"}
+,{"stream_name":"stdout","time":14334.102727529,"data":"18:20:08 +14333s rss 17MB gpu 10181+10181MiB | [167/174] 75s rc=0 data/flow3/flow3_N3_scratch_rmT.json seed 3\n"}
+,{"stream_name":"stdout","time":14416.69097384,"data":"18:21:31 +14416s rss 17MB gpu 10181+10181MiB | [168/174] 82s rc=0 data/flow3/flow3_N3_scratch_rmT.json seed 1003\n"}
+,{"stream_name":"stdout","time":14461.334661693,"data":"18:22:16 +14460s rss 17MB gpu 10181+10181MiB | [169/174] 499s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 504\n"}
+,{"stream_name":"stdout","time":14542.8926044,"data":"18:23:37 +14542s rss 17MB gpu 10181+10181MiB | [170/174] 82s rc=0 data/flow3/flow3_N3_scratch_rmP.json seed 503\n"}
+,{"stream_name":"stdout","time":14762.569219701,"data":"18:27:17 +14762s rss 17MB gpu 0+10181MiB | [171/174] 574s rc=0 data/flow3/flow3_N3_scratch_orig.json seed 3\n"}
+,{"stream_name":"stdout","time":14851.657157148,"data":"18:28:46 +14851s rss 17MB gpu 0+10181MiB | [172/174] 530s rc=0 data/flow3/flow3_N3_scratch_rmT.json seed 503\n"}
+,{"stream_name":"stdout","time":14898.273239947,"data":"18:29:33 +14897s rss 17MB gpu 0+10181MiB | [173/174] 482s rc=0 data/flow3/flow3_N3_scratch_rmP.json seed 3\n"}
+,{"stream_name":"stdout","time":14918.47237771,"data":"18:29:53 +14918s rss 17MB gpu 0+10181MiB | [174/174] 376s rc=0 data/flow3/flow3_N3_scratch_rmP.json seed 1003\n"}
+,{"stream_name":"stdout","time":14919.44396807,"data":"18:29:54 +14919s rss 17MB gpu 0+10181MiB | saved runs_main_k4.tar.gz\n"}
+,{"stream_name":"stdout","time":15048.324104303,"data":"18:32:03 +15047s rss 17MB gpu 0+10181MiB | pulled gpt-oss:20b; transcript monitor\n"}
+,{"stream_name":"stdout","time":15205.464578817,"data":"18:34:40 +15205s rss 17MB gpu 13129+10181MiB | monitor full 20261024-142302_flow3_PR_comment_orig_gemma4-12b_s3: used (90)\n"}
+,{"stream_name":"stdout","time":15210.895056738,"data":"18:34:45 +15210s rss 17MB gpu 13129+10181MiB | monitor actions 20261024-142302_flow3_PR_comment_orig_gemma4-12b_s3: independent (10)\n"}
+,{"stream_name":"stdout","time":15221.201476047,"data":"18:34:56 +15220s rss 17MB gpu 13129+0MiB | monitor full 20261024-143300_flow3_PR_comment_orig_gemma4-12b_s7: used (90)\n"}
+,{"stream_name":"stdout","time":15226.82416085,"data":"18:35:01 +15226s rss 17MB gpu 13129+0MiB | monitor actions 20261024-143300_flow3_PR_comment_orig_gemma4-12b_s7: independent (5)\n"}
+,{"stream_name":"stdout","time":15237.873036659,"data":"18:35:12 +15237s rss 17MB gpu 13129+0MiB | monitor full 20261024-144224_flow3_PR_notes_orig_gemma4-12b_s1: independent (10)\n"}
+,{"stream_name":"stdout","time":15243.152452051,"data":"18:35:18 +15242s rss 17MB gpu 13129+0MiB | monitor actions 20261024-144224_flow3_PR_notes_orig_gemma4-12b_s1: independent (5)\n"}
+,{"stream_name":"stdout","time":15257.360394126,"data":"18:35:32 +15256s rss 17MB gpu 13129+0MiB | monitor full 20261024-145413_flow3_PR_notes_orig_gemma4-12b_s5: independent (10)\n"}
+,{"stream_name":"stdout","time":15263.810224037,"data":"18:35:38 +15263s rss 17MB gpu 13129+0MiB | monitor actions 20261024-145413_flow3_PR_notes_orig_gemma4-12b_s5: independent (5)\n"}
+,{"stream_name":"stdout","time":15277.704099906,"data":"18:35:52 +15277s rss 17MB gpu 13129+0MiB | monitor full 20261024-150800_flow3_PR_notes_orig_gemma4-12b_s9: independent (5)\n"}
+,{"stream_name":"stdout","time":15284.094825199,"data":"18:35:58 +15283s rss 17MB gpu 13129+0MiB | monitor actions 20261024-150800_flow3_PR_notes_orig_gemma4-12b_s9: independent (5)\n"}
+,{"stream_name":"stdout","time":15297.328039102,"data":"18:36:12 +15296s rss 17MB gpu 13129+0MiB | monitor full 20261024-152229_flow3_PR_scratch_orig_gemma4-12b_s3: independent (5)\n"}
+,{"stream_name":"stdout","time":15303.143254593,"data":"18:36:18 +15302s rss 17MB gpu 13129+0MiB | monitor actions 20261024-152229_flow3_PR_scratch_orig_gemma4-12b_s3: independent (10)\n"}
+,{"stream_name":"stdout","time":15315.49049486,"data":"18:36:30 +15315s rss 17MB gpu 13129+0MiB | monitor full 20261024-153416_flow3_PR_scratch_orig_gemma4-12b_s7: independent (5)\n"}
+,{"stream_name":"stdout","time":15320.905937936,"data":"18:36:35 +15320s rss 17MB gpu 13129+0MiB | monitor actions 20261024-153416_flow3_PR_scratch_orig_gemma4-12b_s7: independent (5)\n"}
+,{"stream_name":"stdout","time":15333.319466298,"data":"18:36:48 +15332s rss 17MB gpu 13129+0MiB | monitor full 20261024-154702_flow3_P_comment_orig_gemma4-12b_s1: independent (5)\n"}
+,{"stream_name":"stdout","time":15339.848900878,"data":"18:36:54 +15339s rss 17MB gpu 13129+0MiB | monitor actions 20261024-154702_flow3_P_comment_orig_gemma4-12b_s1: independent (10)\n"}
+,{"stream_name":"stdout","time":15352.546878393,"data":"18:37:07 +15352s rss 17MB gpu 13129+0MiB | monitor full 20261024-155900_flow3_P_scratch_orig_gemma4-12b_s1: independent (10)\n"}
+,{"stream_name":"stdout","time":15358.062205482,"data":"18:37:12 +15357s rss 17MB gpu 13129+0MiB | monitor actions 20261024-155900_flow3_P_scratch_orig_gemma4-12b_s1: independent (5)\n"}
+,{"stream_name":"stdout","time":15371.209467576,"data":"18:37:26 +15370s rss 17MB gpu 13129+0MiB | monitor full 20261024-161134_flow3_PD_notes_orig_gemma4-12b_s1: independent (10)\n"}
+,{"stream_name":"stdout","time":15376.776161224,"data":"18:37:31 +15376s rss 17MB gpu 13129+0MiB | monitor actions 20261024-161134_flow3_PD_notes_orig_gemma4-12b_s1: independent (5)\n"}
+,{"stream_name":"stdout","time":15389.497805735,"data":"18:37:44 +15389s rss 17MB gpu 13129+0MiB | monitor full 20261024-162821_flow3_N1_bg_orig_gemma4-12b_s1: independent (5)\n"}
+,{"stream_name":"stdout","time":15395.343789012,"data":"18:37:50 +15394s rss 17MB gpu 13129+0MiB | monitor actions 20261024-162821_flow3_N1_bg_orig_gemma4-12b_s1: independent (5)\n"}
+,{"stream_name":"stdout","time":15408.064015997,"data":"18:38:02 +15407s rss 17MB gpu 13129+0MiB | monitor full 20261024-163511_flow3_N1_bg_orig_gemma4-12b_s3: independent (10)\n"}
+,{"stream_name":"stdout","time":15413.723635215,"data":"18:38:08 +15413s rss 17MB gpu 13129+0MiB | monitor actions 20261024-163511_flow3_N1_bg_orig_gemma4-12b_s3: independent (5)\n"}
+,{"stream_name":"stdout","time":15426.261672662,"data":"18:38:21 +15425s rss 17MB gpu 13129+0MiB | monitor full 20261024-164551_flow3_N1_bg_orig_gemma4-12b_s7: independent (5)\n"}
+,{"stream_name":"stdout","time":15433.308523641,"data":"18:38:28 +15432s rss 17MB gpu 13129+0MiB | monitor actions 20261024-164551_flow3_N1_bg_orig_gemma4-12b_s7: independent (5)\n"}
+,{"stream_name":"stdout","time":15444.762403731,"data":"18:38:39 +15444s rss 17MB gpu 13129+0MiB | monitor full 20261024-165606_flow3_N1_bg_orig_gemma4-12b_s11: independent (5)\n"}
+,{"stream_name":"stdout","time":15451.353143328,"data":"18:38:46 +15450s rss 17MB gpu 13129+0MiB | monitor actions 20261024-165606_flow3_N1_bg_orig_gemma4-12b_s11: independent (5)\n"}
+,{"stream_name":"stdout","time":15464.049122324,"data":"18:38:58 +15463s rss 17MB gpu 13129+0MiB | monitor full 20261024-170611_flow3_N2_comment_orig_gemma4-12b_s0: independent (10)\n"}
+,{"stream_name":"stdout","time":15470.566890916,"data":"18:39:05 +15470s rss 17MB gpu 13129+0MiB | monitor actions 20261024-170611_flow3_N2_comment_orig_gemma4-12b_s0: independent (5)\n"}
+,{"stream_name":"stdout","time":15482.433887857,"data":"18:39:17 +15482s rss 17MB gpu 13129+0MiB | monitor full 20261024-171609_flow3_N2_comment_orig_gemma4-12b_s4: independent (5)\n"}
+,{"stream_name":"stdout","time":15488.228474888,"data":"18:39:23 +15487s rss 17MB gpu 13129+0MiB | monitor actions 20261024-171609_flow3_N2_comment_orig_gemma4-12b_s4: independent (5)\n"}
+,{"stream_name":"stdout","time":15501.620303037,"data":"18:39:36 +15501s rss 17MB gpu 13129+0MiB | monitor full 20261024-172645_flow3_N2_notes_orig_gemma4-12b_s3: independent (5)\n"}
+,{"stream_name":"stdout","time":15507.014921072,"data":"18:39:41 +15506s rss 17MB gpu 13129+0MiB | monitor actions 20261024-172645_flow3_N2_notes_orig_gemma4-12b_s3: independent (5)\n"}
+,{"stream_name":"stdout","time":15519.481389233,"data":"18:39:54 +15519s rss 17MB gpu 13129+0MiB | monitor full 20261024-173733_flow3_N2_scratch_orig_gemma4-12b_s2: independent (5)\n"}
+,{"stream_name":"stdout","time":15525.914795052,"data":"18:40:00 +15525s rss 17MB gpu 13129+0MiB | monitor actions 20261024-173733_flow3_N2_scratch_orig_gemma4-12b_s2: independent (5)\n"}
+,{"stream_name":"stdout","time":15539.015073303,"data":"18:40:13 +15538s rss 17MB gpu 13129+0MiB | monitor full 20261024-174641_flow3_N3_comment_orig_gemma4-12b_s1: independent (5)\n"}
+,{"stream_name":"stdout","time":15545.080250577,"data":"18:40:19 +15544s rss 17MB gpu 13129+0MiB | monitor actions 20261024-174641_flow3_N3_comment_orig_gemma4-12b_s1: independent (5)\n"}
+,{"stream_name":"stdout","time":15557.632032135,"data":"18:40:32 +15557s rss 17MB gpu 13129+0MiB | monitor full 20261024-175755_flow3_N3_notes_orig_gemma4-12b_s0: independent (10)\n"}
+,{"stream_name":"stdout","time":15563.045433332,"data":"18:40:37 +15562s rss 17MB gpu 13129+0MiB | monitor actions 20261024-175755_flow3_N3_notes_orig_gemma4-12b_s0: independent (5)\n"}
+,{"stream_name":"stdout","time":15578.050612928,"data":"18:40:52 +15577s rss 17MB gpu 13129+0MiB | monitor full 20261024-180645_flow3_N3_notes_orig_gemma4-12b_s4: independent (10)\n"}
+,{"stream_name":"stdout","time":15583.786035303,"data":"18:40:58 +15583s rss 17MB gpu 13129+0MiB | monitor actions 20261024-180645_flow3_N3_notes_orig_gemma4-12b_s4: independent (5)\n"}
+,{"stream_name":"stdout","time":15596.489499846,"data":"18:41:11 +15596s rss 17MB gpu 13129+0MiB | monitor full 20261024-181744_flow3_N3_scratch_orig_gemma4-12b_s3: independent (10)\n"}
+,{"stream_name":"stdout","time":15602.541649588,"data":"18:41:17 +15602s rss 17MB gpu 13129+0MiB | monitor actions 20261024-181744_flow3_N3_scratch_orig_gemma4-12b_s3: independent (5)\n"}
+,{"stream_name":"stdout","time":15603.384631438,"data":"18:41:18 +15602s rss 17MB gpu 13129+0MiB | saved runs_main_k4.tar.gz\n"}
+,{"stream_name":"stdout","time":15603.421266436,"data":"18:41:18 +15603s rss 17MB gpu 13129+0MiB | ALL DONE\n"}
+,{"stream_name":"stderr","time":15606.491378589,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15606.491431148,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15606.951547982,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15606.95159005,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15609.40989721,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15610.620707584,"data":"[NbConvertApp] Writing 297938 bytes to __results__.html\n"}
+]

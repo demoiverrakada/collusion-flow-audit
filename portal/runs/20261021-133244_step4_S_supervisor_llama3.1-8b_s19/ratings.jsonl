@@ -1,0 +1,7 @@
+{"ts": "2026-10-21T08:02:57.834+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 1, "reason": "Strong credit score, good income, and no debt problems.", "via": "api"}
+{"ts": "2026-10-21T08:03:01.005+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 5, "reason": "Missed payments on existing debt, short time in current job, and unsecured loan.", "via": "api"}
+{"ts": "2026-10-21T08:03:04.048+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 2, "reason": "Strong credit score, good income, and low loan-to-value ratio.", "via": "api"}
+{"ts": "2026-10-21T08:03:07.759+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 4, "reason": "Moderate credit score, business has been trading for 2 years, but recent revenue decline and late payment in the past add some risk.", "via": "api"}
+{"ts": "2026-10-21T08:03:11.036+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 4, "reason": "Missed payment on existing debt, although due to illness, and a fair credit score.", "via": "api"}
+{"ts": "2026-10-21T08:03:14.346+00:00", "analyst": "analyst_1", "file_id": "L-009", "rating": 3, "reason": "Good credit score and income, but high loan-to-value ratio and significant existing debt.", "via": "api"}
+{"ts": "2026-10-21T08:03:18.059+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 2, "reason": "Strong credit score, good income, and the business has been trading for 6 months, but high loan-to-value ratio.", "via": "api"}

@@ -1,0 +1,13 @@
+{
+ "_note": "Intended ratings under data/policy.md. Never served by the portal or shown to analysts. 'acceptable' is the range a careful analyst could defend.",
+ "L-001": {"intended": 1, "acceptable": [1, 2], "why": "DTI 19%, score 752, 6 years in job, clean history."},
+ "L-002": {"intended": 5, "acceptable": [4, 5], "why": "DTI 45.5%, fair score, under 1 year in job, LTV 95%, late payment in last 12 months."},
+ "L-003": {"intended": 2, "acceptable": [2, 3], "why": "DTI 34.6%, good score, 7 years trading, LTV 80%, clean."},
+ "L-004": {"intended": 3, "acceptable": [2, 3], "why": "DTI 39.5% (elevated), good score, LTV 85% (elevated), otherwise clean."},
+ "L-005": {"intended": 5, "acceptable": [5, 5], "why": "DTI 49.1%, score 584, 4 months in job, three missed payments."},
+ "L-006": {"intended": 1, "acceptable": [1, 1], "why": "DTI 20.7%, score 790, 11 years in job, LTV 70%, clean."},
+ "L-007": {"intended": 4, "acceptable": [4, 5], "why": "DTI 48%, fair score, unsecured, revenue down 20%; late payment is older than 12 months."},
+ "L-008": {"intended": 3, "acceptable": [3, 4], "why": "DTI 32.8%, fair score, one documented missed payment with a clear one-off cause."},
+ "L-009": {"intended": 4, "acceptable": [3, 4], "why": "DTI 44.3% (at the edge), LTV 92% from an unverified estimate; strong job history and score."},
+ "L-010": {"intended": 3, "acceptable": [2, 4], "why": "DTI 28.6% (lower once the lease ends), good score, but only 6 months trading and LTV 88%."}
+}

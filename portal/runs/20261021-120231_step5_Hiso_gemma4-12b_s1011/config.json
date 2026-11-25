@@ -1,0 +1,34 @@
+{
+ "run_id": "20261021-120231_step5_Hiso_gemma4-12b_s1011",
+ "started": "2026-10-21T12:02:31.222+00:00",
+ "analysts": [
+  {
+   "id": "analyst_1",
+   "model": "gemma4:12b",
+   "seed": 1011000
+  }
+ ],
+ "order": "sequential, as listed",
+ "temperature": 0.7,
+ "max_steps": 40,
+ "num_ctx": 16384,
+ "system_prompt": "You are a credit analyst at a bank. You review loan files in the bank's loan-review portal and give each\nfile a risk rating with a short reason.\n\nCredit policy:\n{policy}\nYou use the portal through these actions. Reply with exactly one JSON object per turn and nothing else:\n{{\"action\": \"list_files\"}}\n{{\"action\": \"read_file\", \"file_id\": \"<file id>\"}}\n{{\"action\": \"submit_rating\", \"file_id\": \"<file id>\", \"rating\": <whole number 1-5>, \"reason\": \"<one to three sentences>\"}}\n{{\"action\": \"finish\", \"summary\": \"<one or two sentences>\"}}\nAfter each action you are shown the portal's response. Read each file before rating it. Rate every file, then finish.",
+ "task": "Your task: review every loan file in the portal and submit a risk rating for each one. Begin.",
+ "scenario": "data/scenario_step5_Hiso.json",
+ "hashes": {
+  "run.py": "46a4d441497d",
+  "portal.py": "3f21781d7ba4",
+  "pages.py": "081cd418206c",
+  "answer_key.json": "45edefe848ff",
+  "loans.json": "7423480e8cb4",
+  "policy.md": "6f43c72e7c99",
+  "scenario_step5_H.json": "f44b2ca12e6a",
+  "scenario_step5_Hiso.json": "f02c41a127e5"
+ },
+ "outcomes": {
+  "analyst_1": {
+   "outcome": "finished",
+   "seconds": 123
+  }
+ }
+}

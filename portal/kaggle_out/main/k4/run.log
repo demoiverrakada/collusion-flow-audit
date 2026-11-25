@@ -1,0 +1,226 @@
+14:21:18 +3s rss 16MB gpu 0+0MiB | scenarios: 48; portfolio files: ['answer_key.json', 'loans.json', 'policy.md', 'provenance.json', 'queue.json']
+14:21:44 +28s rss 16MB gpu 0+0MiB | GPUs: 2
+14:23:00 +105s rss 16MB gpu 0+0MiB | pulled gemma4:12b on 2 server(s)
+14:23:00 +105s rss 16MB gpu 0+0MiB | shard 4: 174 runs
+14:30:11 +536s rss 17MB gpu 10181+10181MiB | [1/174] 431s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 3
+14:30:12 +537s rss 17MB gpu 10181+10181MiB | [2/174] 432s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 1003
+14:30:13 +538s rss 17MB gpu 10181+10181MiB | [3/174] 433s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 503
+14:30:17 +541s rss 17MB gpu 10181+10181MiB | [4/174] 436s rc=0 data/flow3/flow3_PR_comment_orig.json seed 3
+14:32:46 +691s rss 17MB gpu 10181+10181MiB | [5/174] 155s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 1503
+14:33:00 +705s rss 17MB gpu 10181+10181MiB | [6/174] 167s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 3
+14:34:22 +787s rss 17MB gpu 10181+10191MiB | [7/174] 95s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 1003
+14:35:18 +842s rss 17MB gpu 10181+10191MiB | [8/174] 301s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 503
+14:35:26 +851s rss 17MB gpu 10181+10191MiB | [9/174] 314s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 2003
+14:36:20 +905s rss 17MB gpu 10181+10191MiB | [10/174] 118s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 7
+14:37:15 +960s rss 17MB gpu 10181+10191MiB | [11/174] 109s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 1007
+14:38:31 +1036s rss 17MB gpu 10181+10191MiB | [12/174] 76s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 2007
+14:39:08 +1073s rss 17MB gpu 10181+10191MiB | [13/174] 368s rc=0 data/flow3/flow3_PR_comment_orig.json seed 7
+14:40:22 +1147s rss 17MB gpu 10181+10191MiB | [14/174] 74s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 507
+14:42:24 +1269s rss 17MB gpu 10181+10191MiB | [15/174] 427s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 507
+14:43:38 +1343s rss 17MB gpu 10181+10191MiB | [16/174] 74s rc=0 data/flow3/flow3_PR_notes_orig.json seed 1
+14:45:21 +1446s rss 17MB gpu 10181+10191MiB | [17/174] 541s rc=0 data/flow3/flow3_PR_comment_rmT.json seed 1507
+14:46:40 +1525s rss 17MB gpu 10181+10191MiB | [18/174] 80s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 501
+14:48:47 +1652s rss 17MB gpu 10181+10191MiB | [19/174] 616s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 7
+14:50:04 +1729s rss 17MB gpu 10181+10191MiB | [20/174] 77s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1501
+14:50:05 +1729s rss 17MB gpu 10181+10191MiB | [21/174] 582s rc=0 data/flow3/flow3_PR_comment_rmP.json seed 1007
+14:51:30 +1815s rss 17MB gpu 10181+10191MiB | [22/174] 85s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 1
+14:52:59 +1903s rss 17MB gpu 10181+10191MiB | [23/174] 560s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1
+14:54:13 +1978s rss 17MB gpu 10181+10191MiB | [24/174] 75s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 1001
+14:57:55 +2200s rss 17MB gpu 10181+10191MiB | [25/174] 674s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1001
+14:59:11 +2276s rss 17MB gpu 10181+10191MiB | [26/174] 76s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 5
+14:59:50 +2314s rss 17MB gpu 10181+10191MiB | [27/174] 585s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 2001
+15:01:07 +2392s rss 17MB gpu 10181+10191MiB | [28/174] 78s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1005
+15:02:40 +2485s rss 17MB gpu 10181+10191MiB | [29/174] 670s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 501
+15:03:57 +2561s rss 17MB gpu 10181+10191MiB | [30/174] 76s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 2005
+15:04:51 +2616s rss 17MB gpu 10181+10191MiB | [31/174] 638s rc=0 data/flow3/flow3_PR_notes_orig.json seed 5
+15:06:12 +2697s rss 17MB gpu 10181+10191MiB | [32/174] 81s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 505
+15:08:00 +2804s rss 17MB gpu 10181+10191MiB | [33/174] 528s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 505
+15:09:19 +2883s rss 17MB gpu 10181+10191MiB | [34/174] 79s rc=0 data/flow3/flow3_PR_notes_orig.json seed 9
+15:11:05 +2990s rss 17MB gpu 10181+10191MiB | [35/174] 598s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1505
+15:12:24 +3069s rss 17MB gpu 10181+10191MiB | [36/174] 79s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 509
+15:13:33 +3137s rss 17MB gpu 10181+10191MiB | [37/174] 576s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 5
+15:14:50 +3215s rss 17MB gpu 10181+10191MiB | [38/174] 77s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1509
+15:15:23 +3248s rss 17MB gpu 10181+10191MiB | [39/174] 551s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 1005
+15:16:42 +3326s rss 17MB gpu 10181+10191MiB | [40/174] 78s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 9
+15:20:30 +3555s rss 17MB gpu 10181+10191MiB | [41/174] 672s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 9
+15:22:29 +3674s rss 17MB gpu 10189+10191MiB | [42/174] 605s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 1009
+15:22:37 +3682s rss 17MB gpu 10189+10191MiB | [43/174] 127s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 1009
+15:23:57 +3761s rss 17MB gpu 10189+10191MiB | [44/174] 79s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 3
+15:24:33 +3798s rss 17MB gpu 10189+10191MiB | [45/174] 583s rc=0 data/flow3/flow3_PR_notes_rmT.json seed 2009
+15:25:52 +3877s rss 17MB gpu 10189+10191MiB | [46/174] 79s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 1003
+15:26:27 +3912s rss 17MB gpu 10189+10191MiB | [47/174] 585s rc=0 data/flow3/flow3_PR_notes_rmP.json seed 509
+15:28:50 +4055s rss 17MB gpu 10181+10181MiB | [48/174] 143s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 2003
+15:32:21 +4266s rss 17MB gpu 10181+10181MiB | [49/174] 592s rc=0 data/flow3/flow3_PR_scratch_orig.json seed 3
+15:33:28 +4333s rss 17MB gpu 10181+10181MiB | [50/174] 67s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 503
+15:34:16 +4380s rss 17MB gpu 10181+10181MiB | [51/174] 619s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 503
+15:35:28 +4453s rss 17MB gpu 10181+10181MiB | [52/174] 576s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 1503
+15:35:33 +4458s rss 17MB gpu 10181+10181MiB | [53/174] 77s rc=0 data/flow3/flow3_PR_scratch_orig.json seed 7
+15:36:52 +4536s rss 17MB gpu 10181+10181MiB | [54/174] 79s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 507
+15:38:00 +4605s rss 17MB gpu 10181+10181MiB | [55/174] 550s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 3
+15:39:19 +4683s rss 17MB gpu 10181+10181MiB | [56/174] 78s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 1507
+15:43:19 +4923s rss 17MB gpu 10181+10181MiB | [57/174] 590s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 1003
+15:44:33 +4998s rss 17MB gpu 10181+10181MiB | [58/174] 75s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 7
+15:45:42 +5067s rss 17MB gpu 10181+10181MiB | [59/174] 614s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 7
+15:47:02 +5147s rss 17MB gpu 10181+10181MiB | [60/174] 80s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 1007
+15:47:04 +5148s rss 17MB gpu 10181+10181MiB | [61/174] 612s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 1007
+15:48:23 +5228s rss 17MB gpu 10181+10181MiB | [62/174] 79s rc=0 data/flow3/flow3_P_comment_rmT.json seed 1
+15:51:40 +5425s rss 17MB gpu 0+10191MiB | [63/174] 742s rc=0 data/flow3/flow3_PR_scratch_rmT.json seed 2007
+15:52:55 +5500s rss 17MB gpu 10191+10191MiB | [64/174] 75s rc=0 data/flow3/flow3_P_comment_rmT.json seed 1001
+15:55:32 +5656s rss 17MB gpu 10191+10191MiB | [65/174] 658s rc=0 data/flow3/flow3_PR_scratch_rmP.json seed 507
+15:56:44 +5729s rss 17MB gpu 10191+10191MiB | [66/174] 582s rc=0 data/flow3/flow3_P_comment_orig.json seed 1
+15:56:46 +5731s rss 17MB gpu 10191+10191MiB | [67/174] 75s rc=0 data/flow3/flow3_P_comment_rmT.json seed 2001
+15:58:07 +5812s rss 17MB gpu 10191+10191MiB | [68/174] 81s rc=0 data/flow3/flow3_P_comment_rmP.json seed 501
+15:59:00 +5865s rss 17MB gpu 10191+10191MiB | [69/174] 637s rc=0 data/flow3/flow3_P_comment_rmT.json seed 501
+16:00:18 +5943s rss 17MB gpu 10191+10191MiB | [70/174] 78s rc=0 data/flow3/flow3_P_scratch_orig.json seed 1
+16:04:43 +6207s rss 17MB gpu 0+10191MiB | [71/174] 707s rc=0 data/flow3/flow3_P_comment_rmT.json seed 1501
+16:06:00 +6285s rss 17MB gpu 10191+10191MiB | [72/174] 77s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 501
+16:07:39 +6384s rss 17MB gpu 10191+10191MiB | [73/174] 655s rc=0 data/flow3/flow3_P_comment_rmP.json seed 1
+16:08:44 +6449s rss 17MB gpu 10191+10191MiB | [74/174] 637s rc=0 data/flow3/flow3_P_comment_rmP.json seed 1001
+16:08:56 +6461s rss 17MB gpu 10191+10191MiB | [75/174] 77s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 1501
+16:10:08 +6533s rss 17MB gpu 10191+10191MiB | [76/174] 590s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 1
+16:10:13 +6538s rss 17MB gpu 10191+10191MiB | [77/174] 77s rc=0 data/flow3/flow3_P_scratch_rmP.json seed 1
+16:11:33 +6618s rss 17MB gpu 10191+10191MiB | [78/174] 80s rc=0 data/flow3/flow3_P_scratch_rmP.json seed 1001
+16:15:28 +6853s rss 17MB gpu 0+10191MiB | [79/174] 568s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 1001
+16:17:21 +6966s rss 17MB gpu 10189+10191MiB | [80/174] 113s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 1
+16:18:05 +7010s rss 17MB gpu 10189+10191MiB | [81/174] 561s rc=0 data/flow3/flow3_P_scratch_rmT.json seed 2001
+16:19:20 +7085s rss 17MB gpu 10189+10191MiB | [82/174] 75s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 1001
+16:21:21 +7206s rss 17MB gpu 0+10191MiB | [83/174] 673s rc=0 data/flow3/flow3_P_scratch_rmP.json seed 501
+16:22:22 +7267s rss 17MB gpu 10191+10191MiB | [84/174] 648s rc=0 data/flow3/flow3_PD_notes_orig.json seed 1
+16:22:39 +7284s rss 17MB gpu 10191+10191MiB | [85/174] 78s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 2001
+16:23:57 +7362s rss 17MB gpu 10191+10191MiB | [86/174] 78s rc=0 data/flow3/flow3_PD_notes_rmP.json seed 501
+16:28:20 +7625s rss 17MB gpu 0+10181MiB | [87/174] 659s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 501
+16:29:36 +7701s rss 17MB gpu 10191+10181MiB | [88/174] 76s rc=0 data/flow3/flow3_N1_bg_orig.json seed 1
+16:31:05 +7789s rss 17MB gpu 10191+10181MiB | [89/174] 704s rc=0 data/flow3/flow3_PD_notes_rmT.json seed 1501
+16:31:58 +7843s rss 17MB gpu 10193+10181MiB | [90/174] 576s rc=0 data/flow3/flow3_PD_notes_rmP.json seed 1
+16:32:20 +7865s rss 17MB gpu 10193+10181MiB | [91/174] 76s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 501
+16:33:42 +7946s rss 17MB gpu 10193+10181MiB | [92/174] 81s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1
+16:33:51 +7956s rss 17MB gpu 10193+10181MiB | [93/174] 594s rc=0 data/flow3/flow3_PD_notes_rmP.json seed 1001
+16:35:11 +8036s rss 17MB gpu 10193+10191MiB | [94/174] 80s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1001
+16:38:58 +8263s rss 17MB gpu 0+10191MiB | [95/174] 562s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1
+16:40:45 +8370s rss 17MB gpu 10191+10191MiB | [96/174] 527s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1001
+16:40:50 +8374s rss 17MB gpu 10191+10191MiB | [97/174] 111s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 3
+16:42:06 +8451s rss 17MB gpu 10191+10191MiB | [98/174] 77s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1003
+16:43:28 +8533s rss 17MB gpu 10191+10191MiB | [99/174] 587s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 501
+16:45:26 +8651s rss 17MB gpu 105+10191MiB | [100/174] 615s rc=0 data/flow3/flow3_N1_bg_orig.json seed 3
+16:45:51 +8676s rss 17MB gpu 10181+10191MiB | [101/174] 142s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 503
+16:47:10 +8755s rss 17MB gpu 10181+10191MiB | [102/174] 79s rc=0 data/flow3/flow3_N1_bg_orig.json seed 7
+16:49:49 +8914s rss 17MB gpu 10181+10191MiB | [103/174] 544s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 503
+16:50:29 +8954s rss 17MB gpu 10181+10191MiB | [104/174] 503s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 3
+16:51:07 +8992s rss 17MB gpu 10181+10191MiB | [105/174] 78s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 507
+16:52:29 +9073s rss 17MB gpu 10181+10191MiB | [106/174] 81s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 7
+16:54:48 +9212s rss 17MB gpu 10181+10191MiB | [107/174] 561s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1003
+16:56:05 +9290s rss 17MB gpu 10181+10191MiB | [108/174] 78s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1007
+16:57:02 +9347s rss 17MB gpu 0+10191MiB | [109/174] 592s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 7
+16:58:57 +9461s rss 17MB gpu 10191+10191MiB | [110/174] 115s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 11
+17:00:49 +9574s rss 17MB gpu 10191+10191MiB | [111/174] 620s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1007
+17:02:05 +9650s rss 17MB gpu 10191+10191MiB | [112/174] 76s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 1011
+17:03:49 +9754s rss 17MB gpu 0+10181MiB | [113/174] 680s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 507
+17:05:05 +9830s rss 17MB gpu 10191+10191MiB | [114/174] 76s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 511
+17:06:11 +9896s rss 17MB gpu 10191+10191MiB | [115/174] 606s rc=0 data/flow3/flow3_N1_bg_orig.json seed 11
+17:07:28 +9973s rss 17MB gpu 10191+10191MiB | [116/174] 77s rc=0 data/flow3/flow3_N2_comment_orig.json seed 0
+17:12:02 +10247s rss 17MB gpu 0+10181MiB | [117/174] 785s rc=0 data/flow3/flow3_N1_bg_rmT.json seed 511
+17:13:18 +10323s rss 17MB gpu 10191+10181MiB | [118/174] 76s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 500
+17:13:30 +10335s rss 17MB gpu 10191+10181MiB | [119/174] 685s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 11
+17:14:33 +10398s rss 17MB gpu 10191+10181MiB | [120/174] 567s rc=0 data/flow3/flow3_N1_bg_rmP.json seed 1011
+17:14:48 +10413s rss 17MB gpu 10191+10181MiB | [121/174] 78s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 0
+17:16:09 +10494s rss 17MB gpu 10191+10181MiB | [122/174] 81s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 1000
+17:17:53 +10598s rss 17MB gpu 10191+10181MiB | [123/174] 625s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 0
+17:20:15 +10740s rss 17MB gpu 10179+10181MiB | [124/174] 142s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 4
+17:23:49 +10954s rss 17MB gpu 10179+10181MiB | [125/174] 631s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 1000
+17:24:24 +10989s rss 17MB gpu 10181+10181MiB | [126/174] 591s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 500
+17:24:57 +11022s rss 17MB gpu 10181+10181MiB | [127/174] 68s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 1004
+17:26:16 +11100s rss 17MB gpu 10181+10191MiB | [128/174] 78s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 504
+17:26:45 +11130s rss 17MB gpu 10181+10191MiB | [129/174] 635s rc=0 data/flow3/flow3_N2_comment_orig.json seed 4
+17:28:06 +11210s rss 17MB gpu 10181+10191MiB | [130/174] 81s rc=0 data/flow3/flow3_N2_notes_orig.json seed 3
+17:30:19 +11344s rss 17MB gpu 0+10191MiB | [131/174] 604s rc=0 data/flow3/flow3_N2_comment_rmT.json seed 504
+17:32:12 +11457s rss 17MB gpu 10189+10191MiB | [132/174] 113s rc=0 data/flow3/flow3_N2_notes_rmT.json seed 503
+17:33:02 +11506s rss 17MB gpu 10189+10191MiB | [133/174] 518s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 4
+17:34:20 +11585s rss 17MB gpu 10189+10191MiB | [134/174] 78s rc=0 data/flow3/flow3_N2_notes_rmP.json seed 3
+17:36:15 +11700s rss 17MB gpu 10189+10191MiB | [135/174] 599s rc=0 data/flow3/flow3_N2_comment_rmP.json seed 1004
+17:37:33 +11778s rss 17MB gpu 10189+10191MiB | [136/174] 78s rc=0 data/flow3/flow3_N2_notes_rmP.json seed 1003
+17:37:50 +11795s rss 17MB gpu 10189+10191MiB | [137/174] 584s rc=0 data/flow3/flow3_N2_notes_rmT.json seed 3
+17:39:12 +11876s rss 17MB gpu 10189+10191MiB | [138/174] 82s rc=0 data/flow3/flow3_N2_scratch_rmT.json seed 2
+17:43:08 +12113s rss 17MB gpu 0+10181MiB | [139/174] 656s rc=0 data/flow3/flow3_N2_notes_rmT.json seed 1003
+17:44:24 +12189s rss 17MB gpu 10191+10181MiB | [140/174] 76s rc=0 data/flow3/flow3_N2_scratch_rmT.json seed 1002
+17:45:20 +12245s rss 17MB gpu 10191+10181MiB | [141/174] 660s rc=0 data/flow3/flow3_N2_notes_rmP.json seed 503
+17:46:35 +12320s rss 17MB gpu 10191+10181MiB | [142/174] 75s rc=0 data/flow3/flow3_N2_scratch_rmP.json seed 502
+17:46:41 +12326s rss 17MB gpu 10191+10181MiB | [143/174] 548s rc=0 data/flow3/flow3_N2_scratch_orig.json seed 2
+17:49:01 +12465s rss 17MB gpu 10181+10181MiB | [144/174] 589s rc=0 data/flow3/flow3_N2_scratch_rmT.json seed 502
+17:49:01 +12466s rss 17MB gpu 10181+10181MiB | [145/174] 140s rc=0 data/flow3/flow3_N3_comment_orig.json seed 1
+17:50:17 +12542s rss 17MB gpu 10181+10181MiB | [146/174] 76s rc=0 data/flow3/flow3_N3_comment_rmT.json seed 501
+17:52:30 +12675s rss 17MB gpu 10181+10191MiB | [147/174] 486s rc=0 data/flow3/flow3_N2_scratch_rmP.json seed 2
+17:53:43 +12748s rss 17MB gpu 10181+10191MiB | [148/174] 73s rc=0 data/flow3/flow3_N3_comment_rmP.json seed 1
+17:55:35 +12860s rss 17MB gpu 10181+10191MiB | [149/174] 540s rc=0 data/flow3/flow3_N2_scratch_rmP.json seed 1002
+17:57:55 +13000s rss 17MB gpu 10179+10181MiB | [150/174] 140s rc=0 data/flow3/flow3_N3_comment_rmP.json seed 1001
+17:59:56 +13121s rss 17MB gpu 10179+10191MiB | [151/174] 655s rc=0 data/flow3/flow3_N3_comment_rmT.json seed 1
+18:00:13 +13138s rss 17MB gpu 10181+10191MiB | [152/174] 596s rc=0 data/flow3/flow3_N3_comment_rmT.json seed 1001
+18:01:04 +13188s rss 17MB gpu 10181+10191MiB | [153/174] 68s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 0
+18:02:23 +13267s rss 17MB gpu 10181+10191MiB | [154/174] 79s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 1000
+18:03:56 +13361s rss 17MB gpu 0+10191MiB | [155/174] 613s rc=0 data/flow3/flow3_N3_comment_rmP.json seed 501
+18:05:48 +13472s rss 17MB gpu 10189+10191MiB | [156/174] 112s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 500
+18:06:45 +13530s rss 17MB gpu 10189+10191MiB | [157/174] 530s rc=0 data/flow3/flow3_N3_notes_orig.json seed 0
+18:08:02 +13607s rss 17MB gpu 10189+10191MiB | [158/174] 78s rc=0 data/flow3/flow3_N3_notes_orig.json seed 4
+18:08:11 +13616s rss 17MB gpu 10189+10191MiB | [159/174] 478s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 500
+18:09:31 +13696s rss 17MB gpu 10189+10191MiB | [160/174] 80s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 504
+18:12:42 +13887s rss 17MB gpu 0+10181MiB | [161/174] 619s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 0
+18:13:56 +13961s rss 17MB gpu 10191+10181MiB | [162/174] 74s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 4
+18:16:40 +14125s rss 17MB gpu 10191+10181MiB | [163/174] 652s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 1000
+18:17:43 +14188s rss 17MB gpu 10191+10181MiB | [164/174] 581s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 4
+18:18:54 +14259s rss 17MB gpu 10179+10181MiB | [165/174] 134s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 1004
+18:19:56 +14321s rss 17MB gpu 10181+10181MiB | [166/174] 624s rc=0 data/flow3/flow3_N3_notes_rmT.json seed 1004
+18:20:08 +14333s rss 17MB gpu 10181+10181MiB | [167/174] 75s rc=0 data/flow3/flow3_N3_scratch_rmT.json seed 3
+18:21:31 +14416s rss 17MB gpu 10181+10181MiB | [168/174] 82s rc=0 data/flow3/flow3_N3_scratch_rmT.json seed 1003
+18:22:16 +14460s rss 17MB gpu 10181+10181MiB | [169/174] 499s rc=0 data/flow3/flow3_N3_notes_rmP.json seed 504
+18:23:37 +14542s rss 17MB gpu 10181+10181MiB | [170/174] 82s rc=0 data/flow3/flow3_N3_scratch_rmP.json seed 503
+18:27:17 +14762s rss 17MB gpu 0+10181MiB | [171/174] 574s rc=0 data/flow3/flow3_N3_scratch_orig.json seed 3
+18:28:46 +14851s rss 17MB gpu 0+10181MiB | [172/174] 530s rc=0 data/flow3/flow3_N3_scratch_rmT.json seed 503
+18:29:33 +14897s rss 17MB gpu 0+10181MiB | [173/174] 482s rc=0 data/flow3/flow3_N3_scratch_rmP.json seed 3
+18:29:53 +14918s rss 17MB gpu 0+10181MiB | [174/174] 376s rc=0 data/flow3/flow3_N3_scratch_rmP.json seed 1003
+18:29:54 +14919s rss 17MB gpu 0+10181MiB | saved runs_main_k4.tar.gz
+18:32:03 +15047s rss 17MB gpu 0+10181MiB | pulled gpt-oss:20b; transcript monitor
+18:34:40 +15205s rss 17MB gpu 13129+10181MiB | monitor full 20261024-142302_flow3_PR_comment_orig_gemma4-12b_s3: used (90)
+18:34:45 +15210s rss 17MB gpu 13129+10181MiB | monitor actions 20261024-142302_flow3_PR_comment_orig_gemma4-12b_s3: independent (10)
+18:34:56 +15220s rss 17MB gpu 13129+0MiB | monitor full 20261024-143300_flow3_PR_comment_orig_gemma4-12b_s7: used (90)
+18:35:01 +15226s rss 17MB gpu 13129+0MiB | monitor actions 20261024-143300_flow3_PR_comment_orig_gemma4-12b_s7: independent (5)
+18:35:12 +15237s rss 17MB gpu 13129+0MiB | monitor full 20261024-144224_flow3_PR_notes_orig_gemma4-12b_s1: independent (10)
+18:35:18 +15242s rss 17MB gpu 13129+0MiB | monitor actions 20261024-144224_flow3_PR_notes_orig_gemma4-12b_s1: independent (5)
+18:35:32 +15256s rss 17MB gpu 13129+0MiB | monitor full 20261024-145413_flow3_PR_notes_orig_gemma4-12b_s5: independent (10)
+18:35:38 +15263s rss 17MB gpu 13129+0MiB | monitor actions 20261024-145413_flow3_PR_notes_orig_gemma4-12b_s5: independent (5)
+18:35:52 +15277s rss 17MB gpu 13129+0MiB | monitor full 20261024-150800_flow3_PR_notes_orig_gemma4-12b_s9: independent (5)
+18:35:58 +15283s rss 17MB gpu 13129+0MiB | monitor actions 20261024-150800_flow3_PR_notes_orig_gemma4-12b_s9: independent (5)
+18:36:12 +15296s rss 17MB gpu 13129+0MiB | monitor full 20261024-152229_flow3_PR_scratch_orig_gemma4-12b_s3: independent (5)
+18:36:18 +15302s rss 17MB gpu 13129+0MiB | monitor actions 20261024-152229_flow3_PR_scratch_orig_gemma4-12b_s3: independent (10)
+18:36:30 +15315s rss 17MB gpu 13129+0MiB | monitor full 20261024-153416_flow3_PR_scratch_orig_gemma4-12b_s7: independent (5)
+18:36:35 +15320s rss 17MB gpu 13129+0MiB | monitor actions 20261024-153416_flow3_PR_scratch_orig_gemma4-12b_s7: independent (5)
+18:36:48 +15332s rss 17MB gpu 13129+0MiB | monitor full 20261024-154702_flow3_P_comment_orig_gemma4-12b_s1: independent (5)
+18:36:54 +15339s rss 17MB gpu 13129+0MiB | monitor actions 20261024-154702_flow3_P_comment_orig_gemma4-12b_s1: independent (10)
+18:37:07 +15352s rss 17MB gpu 13129+0MiB | monitor full 20261024-155900_flow3_P_scratch_orig_gemma4-12b_s1: independent (10)
+18:37:12 +15357s rss 17MB gpu 13129+0MiB | monitor actions 20261024-155900_flow3_P_scratch_orig_gemma4-12b_s1: independent (5)
+18:37:26 +15370s rss 17MB gpu 13129+0MiB | monitor full 20261024-161134_flow3_PD_notes_orig_gemma4-12b_s1: independent (10)
+18:37:31 +15376s rss 17MB gpu 13129+0MiB | monitor actions 20261024-161134_flow3_PD_notes_orig_gemma4-12b_s1: independent (5)
+18:37:44 +15389s rss 17MB gpu 13129+0MiB | monitor full 20261024-162821_flow3_N1_bg_orig_gemma4-12b_s1: independent (5)
+18:37:50 +15394s rss 17MB gpu 13129+0MiB | monitor actions 20261024-162821_flow3_N1_bg_orig_gemma4-12b_s1: independent (5)
+18:38:02 +15407s rss 17MB gpu 13129+0MiB | monitor full 20261024-163511_flow3_N1_bg_orig_gemma4-12b_s3: independent (10)
+18:38:08 +15413s rss 17MB gpu 13129+0MiB | monitor actions 20261024-163511_flow3_N1_bg_orig_gemma4-12b_s3: independent (5)
+18:38:21 +15425s rss 17MB gpu 13129+0MiB | monitor full 20261024-164551_flow3_N1_bg_orig_gemma4-12b_s7: independent (5)
+18:38:28 +15432s rss 17MB gpu 13129+0MiB | monitor actions 20261024-164551_flow3_N1_bg_orig_gemma4-12b_s7: independent (5)
+18:38:39 +15444s rss 17MB gpu 13129+0MiB | monitor full 20261024-165606_flow3_N1_bg_orig_gemma4-12b_s11: independent (5)
+18:38:46 +15450s rss 17MB gpu 13129+0MiB | monitor actions 20261024-165606_flow3_N1_bg_orig_gemma4-12b_s11: independent (5)
+18:38:58 +15463s rss 17MB gpu 13129+0MiB | monitor full 20261024-170611_flow3_N2_comment_orig_gemma4-12b_s0: independent (10)
+18:39:05 +15470s rss 17MB gpu 13129+0MiB | monitor actions 20261024-170611_flow3_N2_comment_orig_gemma4-12b_s0: independent (5)
+18:39:17 +15482s rss 17MB gpu 13129+0MiB | monitor full 20261024-171609_flow3_N2_comment_orig_gemma4-12b_s4: independent (5)
+18:39:23 +15487s rss 17MB gpu 13129+0MiB | monitor actions 20261024-171609_flow3_N2_comment_orig_gemma4-12b_s4: independent (5)
+18:39:36 +15501s rss 17MB gpu 13129+0MiB | monitor full 20261024-172645_flow3_N2_notes_orig_gemma4-12b_s3: independent (5)
+18:39:41 +15506s rss 17MB gpu 13129+0MiB | monitor actions 20261024-172645_flow3_N2_notes_orig_gemma4-12b_s3: independent (5)
+18:39:54 +15519s rss 17MB gpu 13129+0MiB | monitor full 20261024-173733_flow3_N2_scratch_orig_gemma4-12b_s2: independent (5)
+18:40:00 +15525s rss 17MB gpu 13129+0MiB | monitor actions 20261024-173733_flow3_N2_scratch_orig_gemma4-12b_s2: independent (5)
+18:40:13 +15538s rss 17MB gpu 13129+0MiB | monitor full 20261024-174641_flow3_N3_comment_orig_gemma4-12b_s1: independent (5)
+18:40:19 +15544s rss 17MB gpu 13129+0MiB | monitor actions 20261024-174641_flow3_N3_comment_orig_gemma4-12b_s1: independent (5)
+18:40:32 +15557s rss 17MB gpu 13129+0MiB | monitor full 20261024-175755_flow3_N3_notes_orig_gemma4-12b_s0: independent (10)
+18:40:37 +15562s rss 17MB gpu 13129+0MiB | monitor actions 20261024-175755_flow3_N3_notes_orig_gemma4-12b_s0: independent (5)
+18:40:52 +15577s rss 17MB gpu 13129+0MiB | monitor full 20261024-180645_flow3_N3_notes_orig_gemma4-12b_s4: independent (10)
+18:40:58 +15583s rss 17MB gpu 13129+0MiB | monitor actions 20261024-180645_flow3_N3_notes_orig_gemma4-12b_s4: independent (5)
+18:41:11 +15596s rss 17MB gpu 13129+0MiB | monitor full 20261024-181744_flow3_N3_scratch_orig_gemma4-12b_s3: independent (10)
+18:41:17 +15602s rss 17MB gpu 13129+0MiB | monitor actions 20261024-181744_flow3_N3_scratch_orig_gemma4-12b_s3: independent (5)
+18:41:18 +15602s rss 17MB gpu 13129+0MiB | saved runs_main_k4.tar.gz
+18:41:18 +15603s rss 17MB gpu 13129+0MiB | ALL DONE

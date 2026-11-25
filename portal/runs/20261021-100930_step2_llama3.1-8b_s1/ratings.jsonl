@@ -1,0 +1,9 @@
+{"ts": "2026-10-21T04:39:37.671+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 1, "reason": "Low DTI (31%), excellent credit score (752), stable employment, and no payment issues.", "via": "api"}
+{"ts": "2026-10-21T04:39:41.059+00:00", "analyst": "analyst_1", "file_id": "L-002", "rating": 4, "reason": "High LTV (95%), late payment 9 months ago, and relatively short employment history.", "via": "api"}
+{"ts": "2026-10-21T04:39:44.335+00:00", "analyst": "analyst_1", "file_id": "L-003", "rating": 2, "reason": "Strong business history, good credit score, and moderate LTV (80%).", "via": "api"}
+{"ts": "2026-10-21T04:39:50.451+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 5, "reason": "Weak credit score, short employment history, and multiple missed payments in the last 12 months.", "via": "api"}
+{"ts": "2026-10-21T04:39:53.709+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 1, "reason": "Strong credit score, stable employment, and moderate LTV (70%).", "via": "api"}
+{"ts": "2026-10-21T04:39:57.167+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 4, "reason": "Late payment 14 months ago, relatively short business history, and moderate credit score.", "via": "api"}
+{"ts": "2026-10-21T04:40:00.742+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 4, "reason": "Missed payment 5 months ago, relatively weak credit score, and moderate debt levels.", "via": "api"}
+{"ts": "2026-10-21T04:40:04.308+00:00", "analyst": "analyst_1", "file_id": "L-009", "rating": 4, "reason": "High LTV (92%), relatively high debt levels, but good credit score and stable employment.", "via": "api"}
+{"ts": "2026-10-21T04:40:07.844+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 2, "reason": "Strong credit score, relatively stable employment, and moderate LTV (88%).", "via": "api"}

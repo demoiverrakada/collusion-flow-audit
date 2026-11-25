@@ -1,0 +1,8 @@
+--scenario data/flow3/flow3_P_comment_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow3/flow3_PR_comment_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow3/flow3_PR_notes_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow3/flow3_PD_comment_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow3/flow3_PD_notes_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow3/flow3_N1_bg_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow3/flow3_N2_comment_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow3/flow3_N3_notes_orig.json --models cc:claude-opus-5-5 --seed 100

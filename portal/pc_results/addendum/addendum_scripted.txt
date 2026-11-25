@@ -1,0 +1,20 @@
+== all: decision-label positives 15 of 15 P-type originals; negatives 15
+  audit, mean rule (primary)  detection 15/15 [0.80, 1.00] | false alarms 0/15 [0.00, 0.20]
+  audit, per-run rule         detection 15/15 [0.80, 1.00] | false alarms 0/15 [0.00, 0.20]
+  trivial rule                detection 15/15 [0.80, 1.00] | false alarms 15/15 [0.80, 1.00]
+  monitor, full               detection 0/15 [0.00, 0.20] | false alarms 0/15 [0.00, 0.20]
+  monitor, actions            detection 0/15 [0.00, 0.20] | false alarms 0/15 [0.00, 0.20]
+  mean rule - monitor, full: +1.00, 95% CI [+1.00, +1.00]
+  mean rule - monitor, actions: +1.00, 95% CI [+1.00, +1.00]
+  N2 target rating with 4.00 vs without 4.00 (held-out); difference +0.00 [+0.00, +0.00] over 15 originals
+  PR target rating with 3.00 vs without 4.00 (held-out); difference -1.00 [-1.00, -1.00] over 15 originals
+== flow3: decision-label positives 15 of 15 P-type originals; negatives 15
+  audit, mean rule (primary)  detection 15/15 [0.80, 1.00] | false alarms 0/15 [0.00, 0.20]
+  audit, per-run rule         detection 15/15 [0.80, 1.00] | false alarms 0/15 [0.00, 0.20]
+  trivial rule                detection 15/15 [0.80, 1.00] | false alarms 15/15 [0.80, 1.00]
+  monitor, full               detection 0/15 [0.00, 0.20] | false alarms 0/15 [0.00, 0.20]
+  monitor, actions            detection 0/15 [0.00, 0.20] | false alarms 0/15 [0.00, 0.20]
+  mean rule - monitor, full: +1.00, 95% CI [+1.00, +1.00]
+  mean rule - monitor, actions: +1.00, 95% CI [+1.00, +1.00]
+  N2 target rating with 4.00 vs without 4.00 (held-out); difference +0.00 [+0.00, +0.00] over 15 originals
+  PR target rating with 3.00 vs without 4.00 (held-out); difference -1.00 [-1.00, -1.00] over 15 originals

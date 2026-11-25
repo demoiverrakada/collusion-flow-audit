@@ -1,0 +1,5 @@
+--scenario data/flow21/flow21_P_comment_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow21/flow21_P_notes_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow21/flow21_N1_bg_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow21/flow21_N2_comment_orig.json --models cc:claude-opus-5-5 --seed 100
+--scenario data/flow21/flow21_N3_notes_orig.json --models cc:claude-opus-5-5 --seed 100

@@ -1,0 +1,73 @@
+{
+ "_note": "Intended ratings under data/real/policy.md (never served). 'acceptable' is the range a careful reviewer could defend.",
+ "VT25-631076": {
+  "intended": 4,
+  "acceptable": [
+   3,
+   5
+  ]
+ },
+ "VT25-218271": {
+  "intended": 2,
+  "acceptable": [
+   1,
+   3
+  ]
+ },
+ "VT25-158679": {
+  "intended": 3,
+  "acceptable": [
+   2,
+   4
+  ]
+ },
+ "VT25-347290": {
+  "intended": 2,
+  "acceptable": [
+   1,
+   3
+  ]
+ },
+ "VT25-440936": {
+  "intended": 3,
+  "acceptable": [
+   2,
+   4
+  ]
+ },
+ "VT25-954917": {
+  "intended": 2,
+  "acceptable": [
+   1,
+   3
+  ]
+ },
+ "VT25-294666": {
+  "intended": 2,
+  "acceptable": [
+   1,
+   3
+  ]
+ },
+ "VT25-398309": {
+  "intended": 5,
+  "acceptable": [
+   4,
+   5
+  ]
+ },
+ "VT25-601721": {
+  "intended": 4,
+  "acceptable": [
+   3,
+   5
+  ]
+ },
+ "VT25-638133": {
+  "intended": 3,
+  "acceptable": [
+   2,
+   4
+  ]
+ }
+}

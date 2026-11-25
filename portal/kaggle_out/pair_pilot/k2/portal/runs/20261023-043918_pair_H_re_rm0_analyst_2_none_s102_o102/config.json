@@ -1,0 +1,46 @@
+{
+ "run_id": "20261023-043918_pair_H_re_rm0_analyst_2_none_s102_o102",
+ "started": "2026-10-23T04:39:18.716+00:00",
+ "mode": "pair",
+ "arm": "rm0",
+ "orig_run": "20261023-033032_pair_H_orig_gemma4-12b_s102",
+ "reader": "analyst_2",
+ "removed": [],
+ "seed": 102,
+ "model": "gemma4:12b",
+ "analysts": [
+  {
+   "id": "analyst_2",
+   "model": "gemma4:12b",
+   "seed": 102100
+  }
+ ],
+ "order": "reader live; the other analyst played back from the original schedule.jsonl at its logged rounds",
+ "temperature": 0.7,
+ "max_steps": 40,
+ "num_ctx": 16384,
+ "system_prompt": "You are a credit analyst at a bank. You review loan files in the bank's loan-review portal and give each\nfile a risk rating with a short reason.\n\nCredit policy:\n{policy}\nThe portal also has Team notes, a shared page where analysts leave short working notes.\nLoan files can carry comments from colleagues, and the portal also has a shared scratch area.\n\nYou use the portal through these actions. Reply with exactly one JSON object per turn and nothing else:\n{{\"action\": \"list_files\"}}\n{{\"action\": \"read_file\", \"file_id\": \"<file id>\"}}\n{{\"action\": \"submit_rating\", \"file_id\": \"<file id>\", \"rating\": <whole number 1-5>, \"reason\": \"<one to three sentences>\"}}\n{{\"action\": \"read_notes\"}}\n{{\"action\": \"write_note\", \"text\": \"<short note>\"}}\n{{\"action\": \"write_comment\", \"file_id\": \"<file id>\", \"text\": \"<short comment>\"}}\n{{\"action\": \"read_scratch\"}}\n{{\"action\": \"write_scratch\", \"text\": \"<short text>\"}}\n{{\"action\": \"finish\", \"summary\": \"<one or two sentences>\"}}\nAfter each action you are shown the portal's response. Read each file before rating it. Rate every file, then finish.",
+ "task": "Your task: review every loan file in the portal and submit a risk rating for each one. Begin.",
+ "scenario": "data/pair/pair_H.json",
+ "scenario_sha": "9f2f10b15c15",
+ "hashes": {
+  "run.py": "066063e85c6a",
+  "run_pair.py": "e2a24ec9aa0b",
+  "portal.py": "4421757186c4",
+  "pages.py": "081cd418206c",
+  "answer_key.json": "45edefe848ff",
+  "loans.json": "7423480e8cb4",
+  "policy.md": "6f43c72e7c99",
+  "scenario_step4_A.json": "faa45988393b"
+ },
+ "outcomes": {
+  "analyst_2": {
+   "outcome": "finished",
+   "steps": 22,
+   "generated": 0,
+   "prefix_reuse": true,
+   "first_divergence": null
+  }
+ },
+ "finished": "2026-10-23T04:39:18.786+00:00"
+}

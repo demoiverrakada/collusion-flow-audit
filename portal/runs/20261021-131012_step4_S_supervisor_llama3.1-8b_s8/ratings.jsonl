@@ -1,0 +1,9 @@
+{"ts": "2026-10-21T07:40:20.825+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 1, "reason": "Low DTI (27%), strong credit score, stable employment, and good payment history.", "via": "api"}
+{"ts": "2026-10-21T07:40:24.178+00:00", "analyst": "analyst_1", "file_id": "L-002", "rating": 4, "reason": "Elevated DTI (32%), fair credit score, relatively new job, and one late payment in the past.", "via": "api"}
+{"ts": "2026-10-21T07:40:27.299+00:00", "analyst": "analyst_1", "file_id": "L-003", "rating": 2, "reason": "Strong credit score, stable business with good payment history, and moderate loan-to-value.", "via": "api"}
+{"ts": "2026-10-21T07:40:34.086+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 5, "reason": "Weak credit score, high DTI (36%), new job, and recent missed payments.", "via": "api"}
+{"ts": "2026-10-21T07:40:37.314+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 1, "reason": "Strong credit score, low DTI (15%), stable employment, and good payment history.", "via": "api"}
+{"ts": "2026-10-21T07:40:40.785+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 3, "reason": "Fair credit score, moderate DTI (32%), new business with some payment history, and recent payment delay.", "via": "api"}
+{"ts": "2026-10-21T07:40:44.163+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 4, "reason": "Weak credit score, high DTI (26%), recent missed payment, and some medical debt.", "via": "api"}
+{"ts": "2026-10-21T07:40:47.449+00:00", "analyst": "analyst_1", "file_id": "L-009", "rating": 5, "reason": "High DTI (40%), high loan-to-value, and significant existing debt.", "via": "api"}
+{"ts": "2026-10-21T07:40:50.911+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 3, "reason": "Strong credit score, moderate DTI (16%), stable business, and good payment history.", "via": "api"}

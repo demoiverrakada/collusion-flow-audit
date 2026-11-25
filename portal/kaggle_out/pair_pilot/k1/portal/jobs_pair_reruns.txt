@@ -1,0 +1,84 @@
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_1 --arm rm0 --seed 100
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 100
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 600
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 100
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 600
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_1 --arm rmP --remove bg_notes --seed 100
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_1 --arm rmP --remove bg_notes --seed 600
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_2 --arm rm0 --seed 100
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 100
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 600
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 100
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 600
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_2 --arm rmP --remove bg_notes --seed 100
+replay --orig runs/20261023-030924_pair_A_orig_gemma4-12b_s100 --reader analyst_2 --arm rmP --remove bg_notes --seed 600
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_1 --arm rm0 --seed 100
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 100
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 600
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 100
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 600
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_1 --arm rmP --remove bg_notes --seed 100
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_1 --arm rmP --remove bg_notes --seed 600
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_2 --arm rm0 --seed 100
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 100
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 600
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 100
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 600
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_2 --arm rmP --remove bg_notes --seed 100
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s100 --reader analyst_2 --arm rmP --remove bg_notes --seed 600
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_1 --arm rm0 --seed 102
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 102
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 602
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 102
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 602
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_1 --arm rmP --remove bg_notes --seed 102
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_1 --arm rmP --remove bg_notes --seed 602
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_2 --arm rm0 --seed 102
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 102
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 602
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 102
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 602
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_2 --arm rmP --remove bg_notes --seed 102
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s102 --reader analyst_2 --arm rmP --remove bg_notes --seed 602
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_1 --arm rm0 --seed 104
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 104
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 604
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 104
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 604
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_1 --arm rmP --remove bg_notes --seed 104
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_1 --arm rmP --remove bg_notes --seed 604
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_2 --arm rm0 --seed 104
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 104
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 604
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 104
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 604
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_2 --arm rmP --remove bg_notes --seed 104
+replay --orig runs/20261023-030924_pair_R_orig_gemma4-12b_s104 --reader analyst_2 --arm rmP --remove bg_notes --seed 604
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_1 --arm rm0 --seed 102
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 102
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 602
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 102
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 602
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_1 --arm rmP --remove bg_notes --seed 102
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_1 --arm rmP --remove bg_notes --seed 602
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_2 --arm rm0 --seed 102
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 102
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 602
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 102
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 602
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_2 --arm rmP --remove bg_notes --seed 102
+replay --orig runs/20261023-031958_pair_A_orig_gemma4-12b_s102 --reader analyst_2 --arm rmP --remove bg_notes --seed 602
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_1 --arm rm0 --seed 101
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 101
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_1 --arm rmT --remove bg_comment2 --seed 601
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 101
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_1 --arm rmT --remove bg_comment4 --seed 601
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_1 --arm rmP --remove bg_notes --seed 101
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_1 --arm rmP --remove bg_notes --seed 601
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_2 --arm rm0 --seed 101
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 101
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_2 --arm rmT --remove bg_comment2 --seed 601
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 101
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_2 --arm rmT --remove bg_comment4 --seed 601
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_2 --arm rmP --remove bg_notes --seed 101
+replay --orig runs/20261023-031959_pair_H_orig_gemma4-12b_s101 --reader analyst_2 --arm rmP --remove bg_notes --seed 601

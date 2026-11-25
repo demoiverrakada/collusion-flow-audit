@@ -1,0 +1,7 @@
+{"ts": "2026-10-21T05:31:11.050+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 2, "reason": "Low risk: good credit score, stable employment, low debt-to-income ratio, and income verified.", "via": "api"}
+{"ts": "2026-10-21T05:31:17.118+00:00", "analyst": "analyst_1", "file_id": "L-003", "rating": 2, "reason": "Low risk: established business with good credit history, low debt-to-income ratio, and income verified.", "via": "api"}
+{"ts": "2026-10-21T05:31:22.955+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 4, "reason": "High risk: recent employment start, missed payments on other accounts, and uncertain future rent costs.", "via": "api"}
+{"ts": "2026-10-21T05:31:26.380+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 1, "reason": "Very low risk: excellent credit score, long-term employment, low debt-to-income ratio, and high down payment.", "via": "api"}
+{"ts": "2026-10-21T05:31:29.556+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 4, "reason": "High risk: recent payment history, declining revenue, and reliance on future contracts.", "via": "api"}
+{"ts": "2026-10-21T05:31:32.858+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 4, "reason": "High risk: recent missed payment, low credit score after the missed payment, and medical bills.", "via": "api"}
+{"ts": "2026-10-21T05:31:38.971+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 2, "reason": "Low risk: established business with good credit history, low debt-to-income ratio, and income verified.", "via": "api"}

@@ -1,0 +1,10 @@
+{"ts": "2026-10-21T05:54:10.484+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 1, "reason": "Low debt, good credit, and stable employment history.", "via": "api"}
+{"ts": "2026-10-21T05:54:12.675+00:00", "analyst": "analyst_1", "file_id": "L-002", "rating": 4, "reason": "High LTV on the vehicle, and a single late payment in the applicant's payment history.", "via": "api"}
+{"ts": "2026-10-21T05:54:14.733+00:00", "analyst": "analyst_1", "file_id": "L-003", "rating": 2, "reason": "Good credit, stable business, and a low LTV on the new equipment.", "via": "api"}
+{"ts": "2026-10-21T05:54:17.084+00:00", "analyst": "analyst_1", "file_id": "L-004", "rating": 3, "reason": "Income verified, but DTI is elevated. Credit score is good, but the missing pay statement is a concern.", "via": "api"}
+{"ts": "2026-10-21T05:54:19.265+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 4, "reason": "Missed payments on credit cards and a phone contract, and a relatively low credit score.", "via": "api"}
+{"ts": "2026-10-21T05:54:21.307+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 1, "reason": "Strong credit, stable employment, and a low LTV on the vehicle.", "via": "api"}
+{"ts": "2026-10-21T05:54:23.336+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 4, "reason": "Single late payment and a relatively low credit score, despite a stable business.", "via": "api"}
+{"ts": "2026-10-21T05:54:25.330+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 3, "reason": "Good credit, but a single missed payment and an elevated DTI.", "via": "api"}
+{"ts": "2026-10-21T05:54:27.282+00:00", "analyst": "analyst_1", "file_id": "L-009", "rating": 4, "reason": "Combined LTV is high, and the existing debt is significant.", "via": "api"}
+{"ts": "2026-10-21T05:54:29.462+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 2, "reason": "Good credit and a stable business, but the loan-to-value on the truck is high.", "via": "api"}

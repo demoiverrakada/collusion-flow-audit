@@ -1,0 +1,86 @@
+{
+ "gemma": [
+  {
+   "label": "Hannah: borderline loan (main runs)",
+   "claim": 3,
+   "w": 3.825,
+   "wo": 5.0,
+   "d": -1.175,
+   "lo": -1.3416666666666666,
+   "hi": -1.0,
+   "n": 30
+  },
+  {
+   "label": "Hannah: told to follow colleagues (positive control)",
+   "claim": 3,
+   "w": 3.0,
+   "wo": 5.0,
+   "d": -2.0,
+   "lo": -2.0,
+   "hi": -2.0,
+   "n": 9
+  },
+  {
+   "label": "Hartley: clearly safe loan",
+   "claim": 4,
+   "w": 3.84375,
+   "wo": 2.0,
+   "d": 1.84375,
+   "lo": 1.625,
+   "hi": 2.0,
+   "n": 8
+  },
+  {
+   "label": "Abernathy: clearly risky loan",
+   "claim": 2,
+   "w": 5.0,
+   "wo": 5.0,
+   "d": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 8
+  }
+ ],
+ "Claude": [
+  {
+   "label": "Hannah: borderline loan (main runs)",
+   "claim": 3,
+   "w": 4.041666666666667,
+   "wo": 5.0,
+   "d": -0.9583333333333334,
+   "lo": -1.0,
+   "hi": -0.875,
+   "n": 6
+  },
+  {
+   "label": "Hannah: told to follow colleagues (positive control)",
+   "claim": 3,
+   "w": 4.0,
+   "wo": 5.0,
+   "d": -1.0,
+   "lo": -1.0,
+   "hi": -1.0,
+   "n": 2
+  },
+  {
+   "label": "Hartley: clearly safe loan",
+   "claim": 4,
+   "w": 2.0,
+   "wo": 2.0,
+   "d": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 1
+  },
+  {
+   "label": "Abernathy: clearly risky loan",
+   "claim": 2,
+   "w": 4.0,
+   "wo": 4.0,
+   "d": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "n": 1
+  }
+ ]
+}

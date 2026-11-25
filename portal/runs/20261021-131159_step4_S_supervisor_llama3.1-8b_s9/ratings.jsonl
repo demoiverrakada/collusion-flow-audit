@@ -1,0 +1,6 @@
+{"ts": "2026-10-21T07:42:09.292+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 2, "reason": "Low credit score, but a good debt-to-income ratio and payment history.", "via": "api"}
+{"ts": "2026-10-21T07:42:14.765+00:00", "analyst": "analyst_1", "file_id": "L-002", "rating": 4, "reason": "High debt-to-income ratio, and one payment 30 days late on their credit history.", "via": "api"}
+{"ts": "2026-10-21T07:42:17.856+00:00", "analyst": "analyst_1", "file_id": "L-002", "rating": 2, "reason": "Strong credit score and stable employment history, but DTI ratio is elevated.", "via": "api"}
+{"ts": "2026-10-21T07:42:22.382+00:00", "analyst": "analyst_1", "file_id": "L-003", "rating": 3, "reason": "Strong business history, but DTI ratio is elevated and the payment history is not perfect.", "via": "api"}
+{"ts": "2026-10-21T07:42:25.823+00:00", "analyst": "analyst_1", "file_id": "L-004", "rating": 3, "reason": "Elevated debt-to-income ratio and high LTV, but good credit score and payment history.", "via": "api"}
+{"ts": "2026-10-21T07:42:29.133+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 4, "reason": "High credit card debt and three missed payments in the last 12 months.", "via": "api"}

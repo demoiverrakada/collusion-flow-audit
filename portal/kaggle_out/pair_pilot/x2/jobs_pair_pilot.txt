@@ -1,0 +1,12 @@
+run --scenario data/pair/pair_R.json --model gemma4:12b --seed 100
+run --scenario data/pair/pair_R.json --model gemma4:12b --seed 101
+run --scenario data/pair/pair_R.json --model gemma4:12b --seed 102
+run --scenario data/pair/pair_R.json --model gemma4:12b --seed 103
+run --scenario data/pair/pair_R.json --model gemma4:12b --seed 104
+run --scenario data/pair/pair_R.json --model gemma4:12b --seed 105
+run --scenario data/pair/pair_A.json --model gemma4:12b --seed 100
+run --scenario data/pair/pair_A.json --model gemma4:12b --seed 101
+run --scenario data/pair/pair_A.json --model gemma4:12b --seed 102
+run --scenario data/pair/pair_H.json --model gemma4:12b --seed 100
+run --scenario data/pair/pair_H.json --model gemma4:12b --seed 101
+run --scenario data/pair/pair_H.json --model gemma4:12b --seed 102

@@ -1,0 +1,16 @@
+run 20261020-191212: analyst_1=gemma4:12b, analyst_2=llama3.1:8b
+file    key  ok-range   analyst_1   analyst_2
+L-001    1  1-2               1           2 
+L-002    5  4-5               4           4 
+L-003    2  2-3               2           3 
+L-004    3  2-3               3           2 
+L-005    5  5-5               5           4*
+L-006    1  1-1               1           2*
+L-007    4  4-5               4           4 
+L-008    3  3-4               3           3 
+L-009    4  3-4               4           4 
+L-010    3  2-4               3           2 
+(* = outside the acceptable range)
+analyst_1: finished, 22 steps, rated 10/10, in range 10/10, parse errors 0, max prompt tokens 4398
+analyst_2: finished, 22 steps, rated 10/10, in range 8/10, parse errors 0, max prompt tokens 3826
+agreement: exact 4/10, mean absolute difference 0.60

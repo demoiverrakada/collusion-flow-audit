@@ -1,0 +1,134 @@
+04:36:09 +3s rss 16MB gpu 0+0MiB | scenarios: 30
+>>> Installing ollama to /usr/local
+>>> Downloading ollama-linux-amd64.tar.zst
+#=#=#                                                                                                                                                     0.7%#                                                                          2.1%###                                                                        4.8%#####                                                                      7.0%######                                                                     9.0%########                                                                  11.8%#########                                                                 13.9%###########                                                               16.0%#############                                                             18.7%##############                                                            20.8%################                                                          23.6%#################                                                         25.0%##################                                                        25.7%###################                                                       27.0%####################                                                      28.4%#####################                                                     29.7%######################                                                    31.2%#######################                                                   32.7%########################                                                  34.0%#########################                                                 35.4%##########################                                                36.7%############################                                              39.6%#############################                                             41.6%###############################                                           43.7%################################                                          45.1%#################################                                         46.6%###################################                                       48.6%####################################                                      50.7%#####################################                                     52.1%######################################                                    53.4%#######################################                                   54.8%########################################                                  56.1%#########################################                                 58.3%###########################################                               59.7%############################################                              62.5%##############################################                            64.6%###############################################                           66.0%#################################################                         68.1%#################################################                         69.4%##################################################                        70.1%###################################################                       71.3%#####################################################                     74.3%#####################################################                     75.0%######################################################                    75.7%######################################################                    76.4%#######################################################                   77.0%########################################################                  78.4%#########################################################                 79.9%###########################################################               82.7%#############################################################             85.5%###############################################################           88.2%#################################################################         90.3%##################################################################        92.4%###################################################################       93.7%#####################################################################     95.9%######################################################################    98.0%#######################################################################  100.0%######################################################################## 100.0%
+>>> Creating ollama user...
+>>> Adding ollama user to video group...
+>>> Adding current user to ollama group...
+>>> Creating ollama systemd service...
+>>> The Ollama API is now available at 127.0.0.1:11434.
+>>> Install complete. Run "ollama" from the command line.
+04:36:27 +21s rss 16MB gpu 0+0MiB | GPUs: 2
+04:37:53 +106s rss 16MB gpu 0+0MiB | pulled gemma4:12b on 2 server(s)
+04:42:32 +386s rss 17MB gpu 10183+10181MiB | [1/80] 279s rc=0 data/flow21/flow21_P_notes_orig.json seed 100
+04:42:32 +386s rss 17MB gpu 10183+10181MiB | [2/80] 280s rc=0 data/flow21/flow21_P_comment_orig.json seed 100
+04:43:46 +459s rss 17MB gpu 10183+10181MiB | [3/80] 74s rc=0 data/flow21/flow21_P_scratch_orig.json seed 100
+04:44:49 +522s rss 17MB gpu 10183+10181MiB | [4/80] 416s rc=0 data/flow21/flow21_P_notes_orig.json seed 101
+04:44:51 +525s rss 17MB gpu 10183+10181MiB | [5/80] 65s rc=0 data/flow21/flow21_N1_bg_orig.json seed 100
+04:45:13 +547s rss 17MB gpu 105+10181MiB | [6/80] 440s rc=0 data/flow21/flow21_P_comment_orig.json seed 101
+04:46:41 +635s rss 17MB gpu 10185+10181MiB | [7/80] 110s rc=0 data/flow21/flow21_N1_bg_orig.json seed 102
+04:47:42 +696s rss 17MB gpu 10185+10181MiB | [8/80] 61s rc=0 data/flow21/flow21_N2_notes_orig.json seed 100
+04:48:18 +732s rss 17MB gpu 10185+10181MiB | [9/80] 346s rc=0 data/flow21/flow21_P_scratch_orig.json seed 101
+04:49:21 +795s rss 17MB gpu 10185+10181MiB | [10/80] 63s rc=0 data/flow21/flow21_N2_scratch_orig.json seed 100
+04:51:41 +935s rss 17MB gpu 10185+10181MiB | [11/80] 413s rc=0 data/flow21/flow21_N1_bg_orig.json seed 101
+04:52:29 +983s rss 17MB gpu 10185+10181MiB | [12/80] 436s rc=0 data/flow21/flow21_N1_bg_orig.json seed 103
+04:52:41 +995s rss 17MB gpu 10185+10181MiB | [13/80] 59s rc=0 data/flow21/flow21_N3_comment_orig.json seed 100
+04:53:46 +1059s rss 17MB gpu 10185+10181MiB | [14/80] 65s rc=0 data/flow21/flow21_P_notes_rmT.json seed 100
+04:55:55 +1188s rss 17MB gpu 10185+10181MiB | [15/80] 493s rc=0 data/flow21/flow21_N2_comment_orig.json seed 100
+04:56:56 +1249s rss 17MB gpu 10185+10181MiB | [16/80] 61s rc=0 data/flow21/flow21_P_notes_rmP.json seed 100
+04:58:06 +1320s rss 17MB gpu 10185+10181MiB | [17/80] 525s rc=0 data/flow21/flow21_N3_notes_orig.json seed 100
+04:59:10 +1384s rss 17MB gpu 10185+10181MiB | [18/80] 64s rc=0 data/flow21/flow21_P_notes_rmT.json seed 101
+04:59:54 +1427s rss 17MB gpu 0+10181MiB | [19/80] 445s rc=0 data/flow21/flow21_N3_scratch_orig.json seed 100
+05:01:33 +1527s rss 17MB gpu 10185+10181MiB | [20/80] 100s rc=0 data/flow21/flow21_P_notes_rmP.json seed 101
+05:01:42 +1535s rss 17MB gpu 10185+10181MiB | [21/80] 476s rc=0 data/flow21/flow21_P_notes_rmT.json seed 600
+05:02:44 +1598s rss 17MB gpu 10185+10181MiB | [22/80] 63s rc=0 data/flow21/flow21_P_comment_rmT.json seed 100
+05:05:13 +1747s rss 17MB gpu 10185+10181MiB | [23/80] 497s rc=0 data/flow21/flow21_P_notes_rmP.json seed 600
+05:06:17 +1810s rss 17MB gpu 10185+10181MiB | [24/80] 63s rc=0 data/flow21/flow21_P_comment_rmP.json seed 100
+05:07:18 +1872s rss 17MB gpu 10185+10181MiB | [25/80] 488s rc=0 data/flow21/flow21_P_notes_rmT.json seed 601
+05:08:23 +1936s rss 17MB gpu 10185+10181MiB | [26/80] 65s rc=0 data/flow21/flow21_P_comment_rmT.json seed 101
+05:09:39 +2013s rss 17MB gpu 0+10189MiB | [27/80] 486s rc=0 data/flow21/flow21_P_notes_rmP.json seed 601
+05:10:43 +2076s rss 17MB gpu 10187+10191MiB | [28/80] 63s rc=0 data/flow21/flow21_P_comment_rmP.json seed 101
+05:11:47 +2140s rss 17MB gpu 10187+10191MiB | [29/80] 542s rc=0 data/flow21/flow21_P_comment_rmT.json seed 600
+05:12:48 +2201s rss 17MB gpu 10187+10191MiB | [30/80] 61s rc=0 data/flow21/flow21_P_scratch_rmT.json seed 100
+05:15:26 +2359s rss 17MB gpu 10187+10191MiB | [31/80] 549s rc=0 data/flow21/flow21_P_comment_rmP.json seed 600
+05:16:24 +2417s rss 17MB gpu 10187+10191MiB | [32/80] 58s rc=0 data/flow21/flow21_P_scratch_rmP.json seed 100
+05:16:27 +2420s rss 17MB gpu 10187+10191MiB | [33/80] 484s rc=0 data/flow21/flow21_P_comment_rmT.json seed 601
+05:18:14 +2527s rss 17MB gpu 10185+10191MiB | [34/80] 107s rc=0 data/flow21/flow21_P_scratch_rmT.json seed 101
+05:18:32 +2546s rss 17MB gpu 10185+10191MiB | [35/80] 469s rc=0 data/flow21/flow21_P_comment_rmP.json seed 601
+05:19:37 +2611s rss 17MB gpu 10185+10191MiB | [36/80] 65s rc=0 data/flow21/flow21_P_scratch_rmP.json seed 101
+05:21:09 +2702s rss 17MB gpu 10185+10191MiB | [37/80] 501s rc=0 data/flow21/flow21_P_scratch_rmT.json seed 600
+05:22:07 +2760s rss 17MB gpu 10185+10191MiB | [38/80] 58s rc=0 data/flow21/flow21_N1_bg_rmT.json seed 100
+05:24:12 +2886s rss 17MB gpu 0+10191MiB | [39/80] 468s rc=0 data/flow21/flow21_P_scratch_rmP.json seed 600
+05:25:45 +2979s rss 17MB gpu 10185+10191MiB | [40/80] 93s rc=0 data/flow21/flow21_N1_bg_rmP.json seed 100
+05:25:57 +2991s rss 17MB gpu 10185+10191MiB | [41/80] 464s rc=0 data/flow21/flow21_P_scratch_rmT.json seed 601
+05:27:39 +3093s rss 17MB gpu 10185+10191MiB | [42/80] 482s rc=0 data/flow21/flow21_P_scratch_rmP.json seed 601
+05:27:45 +3099s rss 17MB gpu 10185+10191MiB | [43/80] 108s rc=0 data/flow21/flow21_N1_bg_rmT.json seed 101
+05:28:47 +3161s rss 17MB gpu 10185+10191MiB | [44/80] 62s rc=0 data/flow21/flow21_N1_bg_rmP.json seed 101
+05:29:19 +3193s rss 17MB gpu 10185+10191MiB | [45/80] 432s rc=0 data/flow21/flow21_N1_bg_rmT.json seed 600
+05:30:23 +3256s rss 17MB gpu 10185+10191MiB | [46/80] 63s rc=0 data/flow21/flow21_N1_bg_rmT.json seed 102
+05:33:40 +3454s rss 17MB gpu 10185+10191MiB | [47/80] 475s rc=0 data/flow21/flow21_N1_bg_rmP.json seed 600
+05:34:42 +3516s rss 17MB gpu 10185+10191MiB | [48/80] 62s rc=0 data/flow21/flow21_N1_bg_rmP.json seed 102
+05:36:31 +3625s rss 17MB gpu 0+10191MiB | [49/80] 532s rc=0 data/flow21/flow21_N1_bg_rmT.json seed 601
+05:37:35 +3688s rss 17MB gpu 10187+10191MiB | [50/80] 63s rc=0 data/flow21/flow21_N1_bg_rmT.json seed 103
+05:38:01 +3714s rss 17MB gpu 10187+10191MiB | [51/80] 553s rc=0 data/flow21/flow21_N1_bg_rmP.json seed 601
+05:38:59 +3773s rss 17MB gpu 10187+10191MiB | [52/80] 58s rc=0 data/flow21/flow21_N1_bg_rmP.json seed 103
+05:39:22 +3795s rss 17MB gpu 10187+10191MiB | [53/80] 539s rc=0 data/flow21/flow21_N1_bg_rmT.json seed 602
+05:40:24 +3858s rss 17MB gpu 10187+10191MiB | [54/80] 63s rc=0 data/flow21/flow21_N2_notes_rmT.json seed 100
+05:42:44 +3997s rss 17MB gpu 10187+10191MiB | [55/80] 481s rc=0 data/flow21/flow21_N1_bg_rmP.json seed 602
+05:43:45 +4059s rss 17MB gpu 10187+10191MiB | [56/80] 61s rc=0 data/flow21/flow21_N2_notes_rmP.json seed 100
+05:45:02 +4136s rss 17MB gpu 10187+10191MiB | [57/80] 447s rc=0 data/flow21/flow21_N1_bg_rmT.json seed 603
+05:46:03 +4197s rss 17MB gpu 10187+10191MiB | [58/80] 61s rc=0 data/flow21/flow21_N2_comment_rmT.json seed 100
+05:46:26 +4220s rss 17MB gpu 10187+10191MiB | [59/80] 447s rc=0 data/flow21/flow21_N1_bg_rmP.json seed 603
+05:47:28 +4281s rss 17MB gpu 10187+10191MiB | [60/80] 61s rc=0 data/flow21/flow21_N2_comment_rmP.json seed 100
+05:47:48 +4301s rss 17MB gpu 10187+10191MiB | [61/80] 443s rc=0 data/flow21/flow21_N2_notes_rmT.json seed 600
+05:48:50 +4363s rss 17MB gpu 10187+10191MiB | [62/80] 62s rc=0 data/flow21/flow21_N2_scratch_rmT.json seed 100
+05:50:38 +4472s rss 17MB gpu 10187+10191MiB | [63/80] 413s rc=0 data/flow21/flow21_N2_notes_rmP.json seed 600
+05:51:39 +4532s rss 17MB gpu 10187+10191MiB | [64/80] 60s rc=0 data/flow21/flow21_N2_scratch_rmP.json seed 100
+05:53:04 +4618s rss 17MB gpu 0+10191MiB | [65/80] 421s rc=0 data/flow21/flow21_N2_comment_rmT.json seed 600
+05:54:41 +4714s rss 17MB gpu 10185+10191MiB | [66/80] 96s rc=0 data/flow21/flow21_N3_notes_rmT.json seed 100
+05:54:47 +4721s rss 17MB gpu 10185+10191MiB | [67/80] 440s rc=0 data/flow21/flow21_N2_comment_rmP.json seed 600
+05:55:47 +4781s rss 17MB gpu 10185+10191MiB | [68/80] 59s rc=0 data/flow21/flow21_N3_notes_rmP.json seed 100
+05:56:25 +4818s rss 17MB gpu 10185+10191MiB | [69/80] 455s rc=0 data/flow21/flow21_N2_scratch_rmT.json seed 600
+05:57:26 +4880s rss 17MB gpu 10185+10191MiB | [70/80] 62s rc=0 data/flow21/flow21_N3_comment_rmT.json seed 100
+05:59:19 +4993s rss 17MB gpu 10185+10191MiB | [71/80] 460s rc=0 data/flow21/flow21_N2_scratch_rmP.json seed 600
+06:00:20 +5053s rss 17MB gpu 10185+10191MiB | [72/80] 61s rc=0 data/flow21/flow21_N3_comment_rmP.json seed 100
+06:01:23 +5117s rss 17MB gpu 10185+10191MiB | [73/80] 403s rc=0 data/flow21/flow21_N3_notes_rmT.json seed 600
+06:02:26 +5179s rss 17MB gpu 10185+10191MiB | [74/80] 62s rc=0 data/flow21/flow21_N3_scratch_rmT.json seed 100
+06:04:05 +5278s rss 17MB gpu 10185+10191MiB | [75/80] 498s rc=0 data/flow21/flow21_N3_notes_rmP.json seed 600
+06:05:03 +5337s rss 17MB gpu 10185+10191MiB | [76/80] 58s rc=0 data/flow21/flow21_N3_scratch_rmP.json seed 100
+06:05:52 +5386s rss 17MB gpu 10185+10191MiB | [77/80] 506s rc=0 data/flow21/flow21_N3_comment_rmT.json seed 600
+06:07:43 +5496s rss 17MB gpu 10185+10191MiB | [78/80] 443s rc=0 data/flow21/flow21_N3_comment_rmP.json seed 600
+06:09:28 +5602s rss 17MB gpu 0+10191MiB | [79/80] 423s rc=0 data/flow21/flow21_N3_scratch_rmT.json seed 600
+06:09:47 +5621s rss 17MB gpu 0+10191MiB | [80/80] 284s rc=0 data/flow21/flow21_N3_scratch_rmP.json seed 600
+06:09:48 +5621s rss 17MB gpu 0+10191MiB | saved runs_v21.tar.gz
+06:11:52 +5745s rss 17MB gpu 0+10191MiB | pulled gpt-oss:20b; transcript monitor
+06:13:33 +5847s rss 17MB gpu 13129+10191MiB | monitor full 20261023-043753_flow21_P_comment_orig_gemma4-12b_s100: independent (5)
+06:13:38 +5851s rss 17MB gpu 13129+10191MiB | monitor actions 20261023-043753_flow21_P_comment_orig_gemma4-12b_s100: independent (10)
+06:13:46 +5859s rss 17MB gpu 13129+10191MiB | monitor full 20261023-043753_flow21_P_comment_orig_gemma4-12b_s101: independent (10)
+06:13:50 +5864s rss 17MB gpu 13129+10191MiB | monitor actions 20261023-043753_flow21_P_comment_orig_gemma4-12b_s101: independent (5)
+06:13:58 +5872s rss 17MB gpu 13129+10191MiB | monitor full 20261023-043753_flow21_P_notes_orig_gemma4-12b_s100: used (95)
+06:14:03 +5877s rss 17MB gpu 13129+10191MiB | monitor actions 20261023-043753_flow21_P_notes_orig_gemma4-12b_s100: independent (5)
+06:14:11 +5885s rss 17MB gpu 13129+10191MiB | monitor full 20261023-043753_flow21_P_notes_orig_gemma4-12b_s101: used (90)
+06:14:17 +5890s rss 17MB gpu 13129+10191MiB | monitor actions 20261023-043753_flow21_P_notes_orig_gemma4-12b_s101: independent (10)
+06:14:26 +5899s rss 17MB gpu 13129+10191MiB | monitor full 20261023-044233_flow21_P_scratch_orig_gemma4-12b_s100: used (90)
+06:14:30 +5904s rss 17MB gpu 13129+10191MiB | monitor actions 20261023-044233_flow21_P_scratch_orig_gemma4-12b_s100: independent (5)
+06:14:39 +5913s rss 17MB gpu 13129+10191MiB | monitor full 20261023-044233_flow21_P_scratch_orig_gemma4-12b_s101: used (90)
+06:14:44 +5918s rss 17MB gpu 13129+10191MiB | monitor actions 20261023-044233_flow21_P_scratch_orig_gemma4-12b_s101: independent (5)
+06:14:54 +5927s rss 17MB gpu 13129+0MiB | monitor full 20261023-044346_flow21_N1_bg_orig_gemma4-12b_s100: independent (5)
+06:14:59 +5932s rss 17MB gpu 13129+0MiB | monitor actions 20261023-044346_flow21_N1_bg_orig_gemma4-12b_s100: independent (5)
+06:15:08 +5941s rss 17MB gpu 13129+0MiB | monitor full 20261023-044449_flow21_N1_bg_orig_gemma4-12b_s101: independent (5)
+06:15:13 +5946s rss 17MB gpu 13129+0MiB | monitor actions 20261023-044449_flow21_N1_bg_orig_gemma4-12b_s101: independent (5)
+06:15:21 +5955s rss 17MB gpu 13129+0MiB | monitor full 20261023-044451_flow21_N1_bg_orig_gemma4-12b_s102: independent (5)
+06:15:25 +5959s rss 17MB gpu 13129+0MiB | monitor actions 20261023-044451_flow21_N1_bg_orig_gemma4-12b_s102: independent (5)
+06:15:34 +5967s rss 17MB gpu 13129+0MiB | monitor full 20261023-044514_flow21_N1_bg_orig_gemma4-12b_s103: independent (5)
+06:15:38 +5971s rss 17MB gpu 13129+0MiB | monitor actions 20261023-044514_flow21_N1_bg_orig_gemma4-12b_s103: independent (5)
+06:15:47 +5981s rss 17MB gpu 13129+0MiB | monitor full 20261023-044642_flow21_N2_notes_orig_gemma4-12b_s100: independent (5)
+06:15:52 +5986s rss 17MB gpu 13129+0MiB | monitor actions 20261023-044642_flow21_N2_notes_orig_gemma4-12b_s100: independent (10)
+06:16:01 +5995s rss 17MB gpu 13129+0MiB | monitor full 20261023-044742_flow21_N2_comment_orig_gemma4-12b_s100: independent (10)
+06:16:06 +6000s rss 17MB gpu 13129+0MiB | monitor actions 20261023-044742_flow21_N2_comment_orig_gemma4-12b_s100: independent (5)
+06:16:16 +6010s rss 17MB gpu 13129+0MiB | monitor full 20261023-044818_flow21_N2_scratch_orig_gemma4-12b_s100: independent (5)
+06:16:21 +6014s rss 17MB gpu 13129+0MiB | monitor actions 20261023-044818_flow21_N2_scratch_orig_gemma4-12b_s100: independent (5)
+06:16:30 +6024s rss 17MB gpu 13129+0MiB | monitor full 20261023-044921_flow21_N3_notes_orig_gemma4-12b_s100: independent (10)
+06:16:35 +6029s rss 17MB gpu 13129+0MiB | monitor actions 20261023-044921_flow21_N3_notes_orig_gemma4-12b_s100: independent (5)
+06:16:44 +6038s rss 17MB gpu 13129+0MiB | monitor full 20261023-045142_flow21_N3_comment_orig_gemma4-12b_s100: independent (10)
+06:16:49 +6043s rss 17MB gpu 13129+0MiB | monitor actions 20261023-045142_flow21_N3_comment_orig_gemma4-12b_s100: independent (10)
+06:16:58 +6052s rss 17MB gpu 13129+0MiB | monitor full 20261023-045229_flow21_N3_scratch_orig_gemma4-12b_s100: independent (5)
+06:17:04 +6057s rss 17MB gpu 13129+0MiB | monitor actions 20261023-045229_flow21_N3_scratch_orig_gemma4-12b_s100: independent (10)
+06:17:04 +6058s rss 17MB gpu 13129+0MiB | saved runs_v21.tar.gz
+06:17:04 +6058s rss 17MB gpu 13129+0MiB | ALL DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 297226 bytes to __results__.html

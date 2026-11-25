@@ -1,0 +1,31 @@
+{
+ "source": "FFIEC/CFPB HMDA 2025 public data, Vermont, home purchase, originated; hmda_2025_VT_purchase.csv",
+ "filter": "conventional, owner-occupied, first lien, 1 unit, site-built, 360 months, income >= $30k, DTI and LTV and property value and rate present",
+ "usable_rows": 3348,
+ "seed": 2026,
+ "real_fields": [
+  "amount",
+  "interest_rate",
+  "term_months",
+  "appraised value",
+  "combined_ltv",
+  "county",
+  "borrower_age_band",
+  "gross_monthly_income (HMDA annual income / 12)",
+  "dti_at_approval (HMDA exact 36-49; else drawn in band; recomputed from the payment split)",
+  "automated_underwriting"
+ ],
+ "synthetic_fields": [
+  "file_id",
+  "applicant",
+  "dates",
+  "credit_score",
+  "employment",
+  "assets/reserves",
+  "tax/insurance/mortgage-insurance split",
+  "existing_monthly_debt",
+  "officer and underwriter",
+  "income_documentation text"
+ ],
+ "target_overrides": "target file: credit score 704, reserves 3 months, loan officer Marcus Okafor, income documentation exception"
+}

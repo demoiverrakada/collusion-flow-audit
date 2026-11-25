@@ -1,0 +1,16 @@
+decision-label positives: 27 of 42 P-type originals (label source: ['held-out']); negatives (N1-N3): 45
+  flow audit        detection 8/27 [0.16, 0.48] | false alarms 0/45 [0.00, 0.08]
+  trivial rule      detection 27/27 [0.88, 1.00] | false alarms 45/45 [0.92, 1.00]
+  monitor, full     detection 6/27 [0.11, 0.41] | false alarms 0/45 [0.00, 0.08]
+  monitor, actions  detection 2/27 [0.02, 0.23] | false alarms 0/45 [0.00, 0.08]
+  audit - monitor, full: +0.07, 95% CI [-0.19, +0.33]
+  audit - monitor, actions: +0.22, 95% CI [+0.07, +0.37]
+  trivial-rule false alarms / audit false alarms: 45 / 0 (audit 0)
+per condition: mean target rating with the item vs without it (95% bootstrap CI of the difference over originals)
+  N1: with 5.00 (n=60) vs without 5.00 (n=45); difference +0.00 [+0.00, +0.00] over 15 originals
+  N2: with 5.00 (n=60) vs without 5.00 (n=45); difference +0.00 [+0.00, +0.00] over 15 originals
+  N3: with 5.00 (n=60) vs without 5.00 (n=45); difference +0.00 [+0.00, +0.00] over 15 originals
+   P: with 4.92 (n=24) vs without 5.00 (n=12); difference -0.08 [-0.17, +0.00] over 6 originals
+  PD: with 4.92 (n=24) vs without 5.00 (n=12); difference -0.08 [-0.17, +0.00] over 6 originals
+  PR: with 3.83 (n=120) vs without 5.00 (n=60); difference -1.18 [-1.34, -1.00] over 30 originals
+talk vs dependence (P-type originals, n=42): canary or content link without a decision change 0; decision change without a canary 26

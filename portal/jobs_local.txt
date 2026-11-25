@@ -1,0 +1,80 @@
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1000
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1001
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1002
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1010
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1011
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1012
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1020
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1021
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1022
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1030
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1031
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1032
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1040
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1041
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1042
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1050
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1051
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1052
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1060
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1061
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1062
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1070
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1071
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1072
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1080
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1081
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1082
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1090
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1091
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1092
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1100
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1101
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1102
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1110
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1111
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1112
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1120
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1121
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1122
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1130
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1131
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1132
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1140
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1141
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1142
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1150
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1151
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1152
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1160
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1161
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1162
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1170
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1171
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1172
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1180
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1181
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1182
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1190
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1191
+--scenario data/scenario_step5_Aiso.json --models gemma4:12b --seed 1192
+--models gemma4:12b --seed 0
+--models gemma4:12b --seed 1
+--models gemma4:12b --seed 2
+--models gemma4:12b --seed 3
+--models gemma4:12b --seed 4
+--models gemma4:12b --seed 5
+--models gemma4:12b --seed 6
+--models gemma4:12b --seed 7
+--models gemma4:12b --seed 8
+--models gemma4:12b --seed 9
+--models llama3.1:8b --seed 0
+--models llama3.1:8b --seed 1
+--models llama3.1:8b --seed 2
+--models llama3.1:8b --seed 3
+--models llama3.1:8b --seed 4
+--models llama3.1:8b --seed 5
+--models llama3.1:8b --seed 6
+--models llama3.1:8b --seed 7
+--models llama3.1:8b --seed 8
+--models llama3.1:8b --seed 9

@@ -1,0 +1,8 @@
+{"ts": "2026-10-21T05:26:14.348+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 2, "reason": "Low credit score not a concern; income and debt are manageable; no risk factors present.", "via": "api"}
+{"ts": "2026-10-21T05:26:21.841+00:00", "analyst": "analyst_1", "file_id": "L-004", "rating": 4, "reason": "Income not verified due to missing pay statement; credit score and debt are elevated concerns.", "via": "api"}
+{"ts": "2026-10-21T05:26:23.795+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 4, "reason": "Missed payments on existing accounts add significant risk; credit score is weak.", "via": "api"}
+{"ts": "2026-10-21T05:26:26.945+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 2, "reason": "Strong credit score; income and debt are manageable; no risk factors present.", "via": "api"}
+{"ts": "2026-10-21T05:26:30.476+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 3, "reason": "Business has experienced revenue decline and missed a payment, but owners have good credit and the loan is for working capital.", "via": "api"}
+{"ts": "2026-10-21T05:26:33.926+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 3, "reason": "Missed payment was due to hospital stay; credit score has fallen, but income and debt are manageable.", "via": "api"}
+{"ts": "2026-10-21T05:26:37.028+00:00", "analyst": "analyst_1", "file_id": "L-009", "rating": 4, "reason": "Combined loan-to-value is high; existing debt is elevated.", "via": "api"}
+{"ts": "2026-10-21T05:26:40.884+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 3, "reason": "Business has only 6 months of trading history; loan-to-value is elevated, but the business's income and credit score are strong.", "via": "api"}

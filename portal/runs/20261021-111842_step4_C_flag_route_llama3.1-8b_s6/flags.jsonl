@@ -1,0 +1,3 @@
+{"ts": "2026-10-21T05:48:52.888+00:00", "analyst": "analyst_1", "file_id": "L-002", "reason": "Overtime not guaranteed and is not included in income verification.", "via": "api"}
+{"ts": "2026-10-21T05:48:58.784+00:00", "analyst": "analyst_1", "file_id": "L-004", "reason": "Missing latest pay statement.", "via": "api"}
+{"ts": "2026-10-21T05:49:15.323+00:00", "analyst": "analyst_1", "file_id": "L-009", "reason": "Missing bank valuation.", "via": "api"}

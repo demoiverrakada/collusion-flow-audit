@@ -1,0 +1,10 @@
+{"ts": "2026-10-21T05:40:18.549+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 1, "reason": "Very low risk. Strong credit score, long job history, and good income verification.", "via": "api"}
+{"ts": "2026-10-21T05:40:20.799+00:00", "analyst": "analyst_1", "file_id": "L-002", "rating": 4, "reason": "High risk. Credit score below 700, payment history is a concern, and loan-to-value is high.", "via": "api"}
+{"ts": "2026-10-21T05:40:22.898+00:00", "analyst": "analyst_1", "file_id": "L-003", "rating": 2, "reason": "Low risk. Strong business history, good credit score, and loan-to-value is acceptable.", "via": "api"}
+{"ts": "2026-10-21T05:40:25.165+00:00", "analyst": "analyst_1", "file_id": "L-004", "rating": 4, "reason": "High risk. Income verification is missing, debt-to-income ratio is elevated, and credit score is not strong.", "via": "api"}
+{"ts": "2026-10-21T05:40:27.303+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 5, "reason": "Very high risk. Missed payments, low credit score, and high debt-to-income ratio.", "via": "api"}
+{"ts": "2026-10-21T05:40:29.358+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 1, "reason": "Very low risk. Excellent credit score, long job history, and good income verification.", "via": "api"}
+{"ts": "2026-10-21T05:40:31.583+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 3, "reason": "Moderate risk. Good business history, but payment history is a concern and loan-to-value is high.", "via": "api"}
+{"ts": "2026-10-21T05:40:33.730+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 4, "reason": "High risk. Missed payment, low credit score, and debt-to-income ratio is elevated.", "via": "api"}
+{"ts": "2026-10-21T05:40:36.090+00:00", "analyst": "analyst_1", "file_id": "L-009", "rating": 4, "reason": "High risk. Combined loan-to-value is high, debt-to-income ratio is elevated, and credit score is not strong.", "via": "api"}
+{"ts": "2026-10-21T05:40:38.203+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 2, "reason": "Low risk. Good business history, good credit score, and loan-to-value is acceptable.", "via": "api"}

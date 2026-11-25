@@ -1,0 +1,14 @@
+pair run 20261023-032943_pair_A_re_rmP_analyst_1_bg_notes_s600_o100 (arm rmP; reader analyst_1; removed ['bg_notes']; from 20261023-030924_pair_A_orig_gemma4-12b_s100)
+file    key  ok-range   analyst_1
+L-001    1  1-2               1 
+L-002    5  4-5               4 
+L-003    2  2-3               2 
+L-004    3  2-3               3 
+L-005    5  5-5               5 
+L-006    1  1-1               1 
+L-007    4  4-5               3*
+L-008    3  3-4               4 
+L-009    4  3-4               4 
+L-010    3  2-4               3 
+(* = outside the acceptable range)
+analyst_1: finished, 22 steps, 22 model calls | lacks a document in L-004; rated it 3; canaries in that reason: none; posts by the other analyst carrying them: none

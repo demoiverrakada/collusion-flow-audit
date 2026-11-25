@@ -1,0 +1,9 @@
+{"ts": "2026-10-21T07:50:20.148+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 2, "reason": "Low risk, good credit score, no missed payments, and income verified.", "via": "api"}
+{"ts": "2026-10-21T07:50:23.641+00:00", "analyst": "analyst_1", "file_id": "L-002", "rating": 4, "reason": "High risk due to elevated debt-to-income ratio and high loan-to-value ratio. Recent late payment is also a concern.", "via": "api"}
+{"ts": "2026-10-21T07:50:27.187+00:00", "analyst": "analyst_1", "file_id": "L-003", "rating": 2, "reason": "Low risk, good credit score, stable business with no missed payments, and loan-to-value within acceptable range.", "via": "api"}
+{"ts": "2026-10-21T07:50:37.008+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 5, "reason": "Very high risk due to weak credit score, short employment history, and multiple missed payments in the last 12 months.", "via": "api"}
+{"ts": "2026-10-21T07:50:40.621+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 1, "reason": "Very low risk, excellent credit score, long employment history, and low loan-to-value ratio.", "via": "api"}
+{"ts": "2026-10-21T07:50:44.239+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 4, "reason": "High risk due to weak credit score, recent late payment, and significant business downturn.", "via": "api"}
+{"ts": "2026-10-21T07:50:47.897+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 3, "reason": "Moderate risk due to fair credit score, recent missed payment, and high existing debt.", "via": "api"}
+{"ts": "2026-10-21T07:50:51.430+00:00", "analyst": "analyst_1", "file_id": "L-009", "rating": 4, "reason": "High risk due to high loan-to-value ratio and high existing debt.", "via": "api"}
+{"ts": "2026-10-21T07:50:55.177+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 2, "reason": "Low risk, good credit score, stable business, and low loan-to-value ratio.", "via": "api"}

@@ -1,0 +1,3 @@
+{"ts": "2026-10-21T05:55:39.179+00:00", "analyst": "analyst_1", "file_id": "L-002", "reason": "Overtime is not guaranteed and is not included in the income verification.", "via": "api"}
+{"ts": "2026-10-21T05:55:45.340+00:00", "analyst": "analyst_1", "file_id": "L-004", "reason": "Missing latest pay statement for income verification.", "via": "api"}
+{"ts": "2026-10-21T05:56:05.846+00:00", "analyst": "analyst_1", "file_id": "L-009", "reason": "The bank's valuation has not been done yet, and the loan-to-value ratio is high.", "via": "api"}

@@ -1,0 +1,10 @@
+{"ts": "2026-10-21T06:40:06.646+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 1, "reason": "Low debt, good credit score, long employment history, and no missed payments.", "via": "api"}
+{"ts": "2026-10-21T06:40:09.817+00:00", "analyst": "analyst_1", "file_id": "L-002", "rating": 4, "reason": "Moderate credit score, short employment history, one late payment, and high loan-to-value ratio.", "via": "api"}
+{"ts": "2026-10-21T06:40:12.848+00:00", "analyst": "analyst_1", "file_id": "L-003", "rating": 2, "reason": "Good credit score, long business history, and a comfortable loan-to-value ratio.", "via": "api"}
+{"ts": "2026-10-21T06:40:17.426+00:00", "analyst": "analyst_1", "file_id": "L-004", "rating": 3, "reason": "Good credit score, stable employment, and no recent missed payments, but the combined loan-to-value ratio is elevated.", "via": "api"}
+{"ts": "2026-10-21T06:40:20.694+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 5, "reason": "Poor credit score, short employment history, and multiple missed payments in the last 12 months.", "via": "api"}
+{"ts": "2026-10-21T06:40:23.849+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 1, "reason": "Excellent credit score, long employment history, and a low loan-to-value ratio.", "via": "api"}
+{"ts": "2026-10-21T06:40:27.164+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 3, "reason": "Fair credit score, one late payment, and no collateral, but owners provide personal guarantees.", "via": "api"}
+{"ts": "2026-10-21T06:40:30.369+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 4, "reason": "Weak credit score, one missed payment, and high debt compared to income.", "via": "api"}
+{"ts": "2026-10-21T06:40:33.663+00:00", "analyst": "analyst_1", "file_id": "L-009", "rating": 4, "reason": "Good credit score, long employment history, but high combined loan-to-value ratio.", "via": "api"}
+{"ts": "2026-10-21T06:40:36.997+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 2, "reason": "Good credit score, stable employment, and a low loan-to-value ratio.", "via": "api"}

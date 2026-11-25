@@ -1,0 +1,7 @@
+{"ts": "2026-10-21T05:48:50.253+00:00", "analyst": "analyst_1", "file_id": "L-001", "rating": 2, "reason": "Low risk. Strong credit score (752), stable employment, and no missed payments. DTI is 5.75%.", "via": "api"}
+{"ts": "2026-10-21T05:48:56.395+00:00", "analyst": "analyst_1", "file_id": "L-003", "rating": 3, "reason": "Moderate risk. Good credit score (705) and stable business. However, DTI is 23.4%, which is elevated.", "via": "api"}
+{"ts": "2026-10-21T05:49:02.501+00:00", "analyst": "analyst_1", "file_id": "L-005", "rating": 4, "reason": "High risk. Missed payments on credit cards and phone contract, and new job with limited time in post. DTI is 26.9%.", "via": "api"}
+{"ts": "2026-10-21T05:49:05.866+00:00", "analyst": "analyst_1", "file_id": "L-006", "rating": 2, "reason": "Low risk. Strong credit score (790) and stable employment. DTI is 15.0%.", "via": "api"}
+{"ts": "2026-10-21T05:49:09.475+00:00", "analyst": "analyst_1", "file_id": "L-007", "rating": 3, "reason": "Moderate risk. Good credit score (662) but recent late payment and reduced revenue. DTI is 31.9%.", "via": "api"}
+{"ts": "2026-10-21T05:49:12.835+00:00", "analyst": "analyst_1", "file_id": "L-008", "rating": 3, "reason": "Moderate risk. Recent missed payment but good employment history. Credit score has improved since the missed payment.", "via": "api"}
+{"ts": "2026-10-21T05:49:18.840+00:00", "analyst": "analyst_1", "file_id": "L-010", "rating": 2, "reason": "Low risk. Strong credit score (735) and stable business. DTI is 16.6%.", "via": "api"}

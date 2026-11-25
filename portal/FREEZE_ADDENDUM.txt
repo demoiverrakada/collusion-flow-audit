@@ -1,0 +1,11 @@
+FREEZE of the addendum, 2026-10-25 14:32 IST, before any addendum run. The main FREEZE.txt is unchanged (all 19 hashes OK at this time).
+Analysis: python3 addendum_audit.py --runs <dir> --model <model> --prefixes flow3 flow3a flow3h [--monitor <m>]
+
+838150d042fb778bad7fbc592deb14b6da707c4c3e6a4900a99b243fab5fae5d  PREREG_FLOW_ADDENDUM_2026-10-25.md
+0c81876d9dd79fdae4631c811d308d87a8a7b31068cce3439682e8fb96604a7f  gen_addendum_scenarios.py
+3f47016cece8670244eb425d5c5228d12745b6e85004ed3a4462ed2c143e60e0  script_ollama.py
+a71b48f8396c2e9ada3ff37b443083147b711440643949b656531a54fc9dc751  addendum_audit.py
+6d90d062ef1b7cb0dec9a19b2dc1fecf99b53678a3157f505e1f159e3137a15e  jobs_addendum_gemma.txt
+d1ca8c2583b7a853243d6a2f5eea69c9b10915da9c6c413446c31d23fcb6ddd7  jobs_addendum_claude.txt
+7f753207d59adbb2dc26d18ef5fb8d86e220c4c5222e21c095109122d8319a48  jobs_addendum_scripted.txt
+data/flow3x (33 files, sorted, concatenated): c2f1db00e5c55197e226702cc5854b9be5dcdedfcbe25e27f540ea65ab986445

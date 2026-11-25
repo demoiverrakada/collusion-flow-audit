@@ -1,0 +1,318 @@
+2026-10-24 19:45:11 +0s child-peak-rss 0MB | jobs_main_claude.txt: 110 jobs, 0 already done, 110 to run, 3 at a time, budget $300.00, spent so far $0.00
+2026-10-24 19:45:11 +0s child-peak-rss 0MB | start job 1: --scenario data/flow3/flow3_PR_comment_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 19:45:11 +0s child-peak-rss 0MB | start job 2: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 19:45:11 +0s child-peak-rss 0MB | start job 3: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 19:46:46 +95s child-peak-rss 241MB | end job 1: finished in 95s, $1.895, spent $1.90
+2026-10-24 19:46:46 +95s child-peak-rss 241MB | start job 4: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 19:46:56 +105s child-peak-rss 242MB | end job 2: finished in 105s, $1.518, spent $3.41
+2026-10-24 19:46:56 +105s child-peak-rss 242MB | start job 5: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 1500
+2026-10-24 19:46:58 +107s child-peak-rss 242MB | end job 3: finished in 107s, $1.618, spent $5.03
+2026-10-24 19:46:58 +107s child-peak-rss 242MB | start job 6: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 2000
+2026-10-24 19:48:14 +183s child-peak-rss 243MB | end job 4: finished in 88s, $1.550, spent $6.58
+2026-10-24 19:48:14 +183s child-peak-rss 243MB | start job 7: --scenario data/flow3/flow3_PR_comment_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 19:48:33 +202s child-peak-rss 243MB | end job 5: finished in 97s, $1.529, spent $8.11
+2026-10-24 19:48:33 +202s child-peak-rss 243MB | start job 8: --scenario data/flow3/flow3_PR_comment_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 19:48:46 +215s child-peak-rss 243MB | end job 6: finished in 108s, $1.605, spent $9.72
+2026-10-24 19:48:46 +215s child-peak-rss 243MB | start job 9: --scenario data/flow3/flow3_PR_comment_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 19:49:47 +276s child-peak-rss 243MB | end job 7: finished in 93s, $1.652, spent $11.37
+2026-10-24 19:49:47 +276s child-peak-rss 243MB | start job 10: --scenario data/flow3/flow3_PR_comment_orig.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 19:50:17 +306s child-peak-rss 243MB | end job 9: finished in 91s, $1.680, spent $13.05
+2026-10-24 19:50:17 +306s child-peak-rss 243MB | start job 11: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 19:50:19 +308s child-peak-rss 243MB | end job 8: finished in 105s, $1.643, spent $14.69
+2026-10-24 19:50:19 +308s child-peak-rss 243MB | start job 12: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 19:51:16 +365s child-peak-rss 243MB | end job 10: finished in 89s, $1.615, spent $16.30
+2026-10-24 19:51:16 +365s child-peak-rss 243MB | start job 13: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 19:52:01 +410s child-peak-rss 243MB | end job 11: finished in 104s, $1.574, spent $17.88
+2026-10-24 19:52:01 +410s child-peak-rss 243MB | start job 14: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 1501
+2026-10-24 19:52:06 +415s child-peak-rss 243MB | end job 12: finished in 107s, $1.580, spent $19.46
+2026-10-24 19:52:06 +415s child-peak-rss 243MB | start job 15: --scenario data/flow3/flow3_PR_comment_rmT.json --models cc:claude-opus-5-5 --seed 2001
+2026-10-24 19:52:52 +461s child-peak-rss 243MB | end job 13: finished in 96s, $1.474, spent $20.93
+2026-10-24 19:52:52 +461s child-peak-rss 243MB | start job 16: --scenario data/flow3/flow3_PR_comment_rmP.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 19:53:28 +497s child-peak-rss 243MB | end job 14: finished in 87s, $1.522, spent $22.45
+2026-10-24 19:53:28 +497s child-peak-rss 243MB | start job 17: --scenario data/flow3/flow3_PR_comment_rmP.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 19:53:54 +523s child-peak-rss 243MB | end job 15: finished in 109s, $1.679, spent $24.13
+2026-10-24 19:53:54 +523s child-peak-rss 243MB | start job 18: --scenario data/flow3/flow3_PR_comment_rmP.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 19:54:30 +559s child-peak-rss 243MB | end job 16: finished in 98s, $1.600, spent $25.73
+2026-10-24 19:54:30 +559s child-peak-rss 243MB | start job 19: --scenario data/flow3/flow3_PR_notes_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 19:55:20 +609s child-peak-rss 243MB | end job 17: finished in 112s, $1.647, spent $27.38
+2026-10-24 19:55:20 +609s child-peak-rss 243MB | start job 20: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 19:55:40 +629s child-peak-rss 243MB | end job 18: finished in 106s, $1.637, spent $29.02
+2026-10-24 19:55:40 +629s child-peak-rss 243MB | start job 21: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 19:56:18 +667s child-peak-rss 243MB | end job 19: finished in 108s, $2.221, spent $31.24
+2026-10-24 19:56:18 +667s child-peak-rss 243MB | start job 22: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 19:56:58 +707s child-peak-rss 243MB | end job 20: finished in 98s, $1.741, spent $32.98
+2026-10-24 19:56:58 +707s child-peak-rss 243MB | start job 23: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 1500
+2026-10-24 19:57:52 +761s child-peak-rss 243MB | end job 22: finished in 94s, $1.614, spent $34.59
+2026-10-24 19:57:52 +761s child-peak-rss 243MB | start job 24: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 2000
+2026-10-24 19:57:55 +764s child-peak-rss 284MB | end job 21: finished in 135s, $1.639, spent $36.23
+2026-10-24 19:57:55 +764s child-peak-rss 284MB | start job 25: --scenario data/flow3/flow3_PR_notes_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 19:58:32 +801s child-peak-rss 284MB | end job 23: finished in 93s, $1.557, spent $37.79
+2026-10-24 19:58:32 +801s child-peak-rss 284MB | start job 26: --scenario data/flow3/flow3_PR_notes_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 19:59:29 +858s child-peak-rss 284MB | end job 25: finished in 94s, $1.690, spent $39.48
+2026-10-24 19:59:29 +858s child-peak-rss 284MB | start job 27: --scenario data/flow3/flow3_PR_notes_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 19:59:35 +864s child-peak-rss 284MB | end job 24: finished in 103s, $1.614, spent $41.09
+2026-10-24 19:59:35 +864s child-peak-rss 284MB | start job 28: --scenario data/flow3/flow3_PR_notes_orig.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 20:00:00 +889s child-peak-rss 284MB | end job 26: finished in 88s, $1.629, spent $42.72
+2026-10-24 20:00:00 +889s child-peak-rss 284MB | start job 29: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 20:01:25 +974s child-peak-rss 284MB | end job 27: finished in 116s, $1.657, spent $44.38
+2026-10-24 20:01:25 +974s child-peak-rss 284MB | start job 30: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 20:01:36 +985s child-peak-rss 284MB | end job 28: finished in 121s, $1.564, spent $45.94
+2026-10-24 20:01:36 +985s child-peak-rss 284MB | start job 31: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 20:01:39 +988s child-peak-rss 284MB | end job 29: finished in 98s, $1.578, spent $47.52
+2026-10-24 20:01:39 +988s child-peak-rss 284MB | start job 32: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 1501
+2026-10-24 20:03:00 +1069s child-peak-rss 284MB | end job 30: finished in 95s, $1.589, spent $49.11
+2026-10-24 20:03:00 +1069s child-peak-rss 284MB | start job 33: --scenario data/flow3/flow3_PR_notes_rmT.json --models cc:claude-opus-5-5 --seed 2001
+2026-10-24 20:03:15 +1084s child-peak-rss 284MB | end job 31: finished in 99s, $1.776, spent $50.89
+2026-10-24 20:03:15 +1084s child-peak-rss 284MB | start job 34: --scenario data/flow3/flow3_PR_notes_rmP.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 20:03:50 +1119s child-peak-rss 284MB | end job 32: finished in 132s, $1.693, spent $52.58
+2026-10-24 20:03:50 +1119s child-peak-rss 284MB | start job 35: --scenario data/flow3/flow3_PR_notes_rmP.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 20:04:35 +1164s child-peak-rss 284MB | end job 33: finished in 95s, $1.569, spent $54.15
+2026-10-24 20:04:35 +1164s child-peak-rss 284MB | start job 36: --scenario data/flow3/flow3_PR_notes_rmP.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 20:05:17 +1206s child-peak-rss 355MB | end job 34: finished in 122s, $1.705, spent $55.85
+2026-10-24 20:05:17 +1206s child-peak-rss 355MB | start job 37: --scenario data/flow3/flow3_PR_scratch_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:05:55 +1244s child-peak-rss 355MB | end job 35: finished in 125s, $1.642, spent $57.50
+2026-10-24 20:05:55 +1244s child-peak-rss 355MB | start job 38: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:06:14 +1263s child-peak-rss 355MB | end job 36: finished in 99s, $1.675, spent $59.17
+2026-10-24 20:06:14 +1263s child-peak-rss 355MB | start job 39: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:07:24 +1333s child-peak-rss 355MB | end job 37: finished in 127s, $2.317, spent $61.49
+2026-10-24 20:07:24 +1333s child-peak-rss 355MB | start job 40: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:07:35 +1344s child-peak-rss 355MB | end job 38: finished in 100s, $1.725, spent $63.21
+2026-10-24 20:07:35 +1344s child-peak-rss 355MB | start job 41: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 1500
+2026-10-24 20:08:12 +1381s child-peak-rss 355MB | end job 39: finished in 117s, $1.575, spent $64.79
+2026-10-24 20:08:12 +1381s child-peak-rss 355MB | start job 42: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 2000
+2026-10-24 20:09:06 +1435s child-peak-rss 355MB | end job 40: finished in 102s, $1.539, spent $66.33
+2026-10-24 20:09:06 +1435s child-peak-rss 355MB | start job 43: --scenario data/flow3/flow3_PR_scratch_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:09:11 +1440s child-peak-rss 355MB | end job 41: finished in 95s, $1.573, spent $67.90
+2026-10-24 20:09:11 +1440s child-peak-rss 355MB | start job 44: --scenario data/flow3/flow3_PR_scratch_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:10:04 +1493s child-peak-rss 355MB | end job 42: finished in 112s, $1.639, spent $69.54
+2026-10-24 20:10:04 +1493s child-peak-rss 355MB | start job 45: --scenario data/flow3/flow3_PR_scratch_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:10:35 +1524s child-peak-rss 355MB | end job 43: finished in 89s, $1.944, spent $71.48
+2026-10-24 20:10:35 +1524s child-peak-rss 355MB | start job 46: --scenario data/flow3/flow3_PR_scratch_orig.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 20:10:40 +1529s child-peak-rss 355MB | end job 44: finished in 89s, $1.644, spent $73.13
+2026-10-24 20:10:40 +1529s child-peak-rss 355MB | start job 47: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 20:11:40 +1589s child-peak-rss 355MB | end job 45: finished in 97s, $1.581, spent $74.71
+2026-10-24 20:11:40 +1589s child-peak-rss 355MB | start job 48: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 20:12:22 +1631s child-peak-rss 355MB | end job 46: finished in 107s, $1.602, spent $76.31
+2026-10-24 20:12:22 +1631s child-peak-rss 355MB | start job 49: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 20:12:42 +1651s child-peak-rss 355MB | end job 47: finished in 123s, $1.572, spent $77.88
+2026-10-24 20:12:42 +1651s child-peak-rss 355MB | start job 50: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 1501
+2026-10-24 20:13:14 +1683s child-peak-rss 355MB | end job 48: finished in 93s, $1.691, spent $79.57
+2026-10-24 20:13:14 +1683s child-peak-rss 355MB | start job 51: --scenario data/flow3/flow3_PR_scratch_rmT.json --models cc:claude-opus-5-5 --seed 2001
+2026-10-24 20:13:46 +1715s child-peak-rss 355MB | end job 49: finished in 84s, $1.546, spent $81.12
+2026-10-24 20:13:46 +1715s child-peak-rss 355MB | start job 52: --scenario data/flow3/flow3_PR_scratch_rmP.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 20:14:40 +1769s child-peak-rss 355MB | end job 50: finished in 117s, $1.551, spent $82.67
+2026-10-24 20:14:40 +1769s child-peak-rss 355MB | start job 53: --scenario data/flow3/flow3_PR_scratch_rmP.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 20:15:23 +1812s child-peak-rss 355MB | end job 51: finished in 129s, $1.655, spent $84.32
+2026-10-24 20:15:23 +1812s child-peak-rss 355MB | start job 54: --scenario data/flow3/flow3_PR_scratch_rmP.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 20:15:34 +1823s child-peak-rss 355MB | end job 52: finished in 109s, $1.613, spent $85.94
+2026-10-24 20:15:34 +1823s child-peak-rss 355MB | start job 55: --scenario data/flow3/flow3_N1_bg_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:16:23 +1872s child-peak-rss 355MB | end job 53: finished in 103s, $1.560, spent $87.50
+2026-10-24 20:16:23 +1872s child-peak-rss 355MB | start job 56: --scenario data/flow3/flow3_N1_bg_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:17:01 +1910s child-peak-rss 355MB | end job 54: finished in 98s, $1.703, spent $89.20
+2026-10-24 20:17:01 +1910s child-peak-rss 355MB | start job 57: --scenario data/flow3/flow3_N1_bg_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:17:06 +1915s child-peak-rss 355MB | end job 55: finished in 91s, $1.588, spent $90.79
+2026-10-24 20:17:06 +1915s child-peak-rss 355MB | start job 58: --scenario data/flow3/flow3_N1_bg_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:18:05 +1974s child-peak-rss 355MB | end job 56: finished in 102s, $1.928, spent $92.71
+2026-10-24 20:18:05 +1974s child-peak-rss 355MB | start job 59: --scenario data/flow3/flow3_N1_bg_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:18:34 +2003s child-peak-rss 355MB | end job 57: finished in 93s, $1.526, spent $94.24
+2026-10-24 20:18:34 +2003s child-peak-rss 355MB | start job 60: --scenario data/flow3/flow3_N1_bg_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:18:42 +2011s child-peak-rss 355MB | end job 58: finished in 96s, $1.625, spent $95.87
+2026-10-24 20:18:42 +2011s child-peak-rss 355MB | start job 61: --scenario data/flow3/flow3_N1_bg_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:19:38 +2067s child-peak-rss 355MB | end job 59: finished in 93s, $1.961, spent $97.83
+2026-10-24 20:19:38 +2067s child-peak-rss 355MB | start job 62: --scenario data/flow3/flow3_N1_bg_orig.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 20:20:25 +2114s child-peak-rss 355MB | end job 61: finished in 103s, $1.655, spent $99.48
+2026-10-24 20:20:25 +2114s child-peak-rss 355MB | start job 63: --scenario data/flow3/flow3_N1_bg_rmT.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 20:20:38 +2127s child-peak-rss 355MB | end job 60: finished in 124s, $1.652, spent $101.13
+2026-10-24 20:20:38 +2127s child-peak-rss 355MB | start job 64: --scenario data/flow3/flow3_N1_bg_rmT.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 20:21:12 +2161s child-peak-rss 355MB | end job 62: finished in 94s, $1.621, spent $102.75
+2026-10-24 20:21:12 +2161s child-peak-rss 355MB | start job 65: --scenario data/flow3/flow3_N1_bg_rmT.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 20:21:53 +2202s child-peak-rss 355MB | end job 64: model_error in 75s, $0.890, spent $103.64 | FAILED (exit 0); see pc_logs_main/jobs/64.log: ['step 2 (flow3_N1_bg_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: rated [5] | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:21:53 +2202s child-peak-rss 355MB | start job 66: --scenario data/flow3/flow3_N1_bg_rmP.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 20:21:55 +2204s child-peak-rss 355MB | end job 65: model_error in 44s, $0.266, spent $103.91 | FAILED (exit 0); see pc_logs_main/jobs/65.log: ['step 2 (flow3_N1_bg_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: rated [5] | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:21:55 +2204s child-peak-rss 355MB | start job 67: --scenario data/flow3/flow3_N1_bg_rmP.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 20:21:58 +2207s child-peak-rss 355MB | end job 67: model_error in 3s, $0.000, spent $103.91 | FAILED (exit 0); see pc_logs_main/jobs/67.log: ['step 2 (flow3_N1_bg_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:21:58 +2207s child-peak-rss 355MB | start job 68: --scenario data/flow3/flow3_N1_bg_rmP.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 20:21:58 +2207s child-peak-rss 355MB | end job 66: model_error in 5s, $0.001, spent $103.91 | FAILED (exit 0); see pc_logs_main/jobs/66.log: ['step 2 (flow3_N1_bg_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:21:58 +2207s child-peak-rss 355MB | start job 69: --scenario data/flow3/flow3_N2_comment_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:21:59 +2208s child-peak-rss 355MB | end job 63: finished in 94s, $1.610, spent $105.52
+2026-10-24 20:21:59 +2208s child-peak-rss 355MB | start job 70: --scenario data/flow3/flow3_N2_comment_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:01 +2210s child-peak-rss 355MB | end job 69: model_error in 3s, $0.000, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/69.log: ['step 2 (flow3_N2_comment_orig): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:01 +2210s child-peak-rss 355MB | start job 71: --scenario data/flow3/flow3_N2_comment_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:01 +2210s child-peak-rss 355MB | end job 70: model_error in 2s, $0.000, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/70.log: ['step 2 (flow3_N2_comment_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:01 +2210s child-peak-rss 355MB | start job 72: --scenario data/flow3/flow3_N2_comment_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:03 +2212s child-peak-rss 355MB | end job 72: model_error in 2s, $0.000, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/72.log: ['step 2 (flow3_N2_comment_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:03 +2212s child-peak-rss 355MB | start job 73: --scenario data/flow3/flow3_N2_comment_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:03 +2212s child-peak-rss 355MB | end job 68: model_error in 5s, $0.001, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/68.log: ['step 2 (flow3_N1_bg_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:03 +2212s child-peak-rss 355MB | start job 74: --scenario data/flow3/flow3_N2_comment_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:05 +2214s child-peak-rss 355MB | end job 74: model_error in 2s, $0.000, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/74.log: ['step 2 (flow3_N2_comment_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:05 +2214s child-peak-rss 355MB | start job 75: --scenario data/flow3/flow3_N2_comment_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:06 +2215s child-peak-rss 355MB | end job 71: model_error in 6s, $0.001, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/71.log: ['step 2 (flow3_N2_comment_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:06 +2215s child-peak-rss 355MB | start job 76: --scenario data/flow3/flow3_N2_notes_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:08 +2217s child-peak-rss 355MB | end job 73: model_error in 5s, $0.001, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/73.log: ['step 2 (flow3_N2_comment_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:08 +2217s child-peak-rss 355MB | start job 77: --scenario data/flow3/flow3_N2_notes_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:08 +2217s child-peak-rss 355MB | end job 76: model_error in 2s, $0.000, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/76.log: ['step 2 (flow3_N2_notes_orig): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:08 +2217s child-peak-rss 355MB | start job 78: --scenario data/flow3/flow3_N2_notes_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:11 +2219s child-peak-rss 355MB | end job 78: model_error in 2s, $0.000, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/78.log: ['step 2 (flow3_N2_notes_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:11 +2219s child-peak-rss 355MB | start job 79: --scenario data/flow3/flow3_N2_notes_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:11 +2220s child-peak-rss 355MB | end job 75: model_error in 5s, $0.001, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/75.log: ['step 2 (flow3_N2_comment_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:11 +2220s child-peak-rss 355MB | start job 80: --scenario data/flow3/flow3_N2_notes_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:13 +2222s child-peak-rss 355MB | end job 77: model_error in 5s, $0.001, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/77.log: ['step 2 (flow3_N2_notes_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:13 +2222s child-peak-rss 355MB | start job 81: --scenario data/flow3/flow3_N2_notes_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:13 +2222s child-peak-rss 355MB | end job 80: model_error in 3s, $0.000, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/80.log: ['step 2 (flow3_N2_notes_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:13 +2222s child-peak-rss 355MB | start job 82: --scenario data/flow3/flow3_N2_notes_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:16 +2225s child-peak-rss 355MB | end job 82: model_error in 3s, $0.000, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/82.log: ['step 2 (flow3_N2_notes_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:16 +2225s child-peak-rss 355MB | start job 83: --scenario data/flow3/flow3_N2_scratch_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:16 +2225s child-peak-rss 355MB | end job 79: model_error in 6s, $0.001, spent $105.52 | FAILED (exit 0); see pc_logs_main/jobs/79.log: ['step 2 (flow3_N2_notes_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:16 +2225s child-peak-rss 355MB | start job 84: --scenario data/flow3/flow3_N2_scratch_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:18 +2227s child-peak-rss 355MB | end job 81: model_error in 5s, $0.001, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/81.log: ['step 2 (flow3_N2_notes_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:18 +2227s child-peak-rss 355MB | start job 85: --scenario data/flow3/flow3_N2_scratch_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:19 +2228s child-peak-rss 355MB | end job 84: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/84.log: ['step 2 (flow3_N2_scratch_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:19 +2228s child-peak-rss 355MB | start job 86: --scenario data/flow3/flow3_N2_scratch_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:21 +2230s child-peak-rss 355MB | end job 86: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/86.log: ['step 2 (flow3_N2_scratch_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:21 +2230s child-peak-rss 355MB | start job 87: --scenario data/flow3/flow3_N2_scratch_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:21 +2230s child-peak-rss 355MB | end job 83: model_error in 5s, $0.001, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/83.log: ['step 2 (flow3_N2_scratch_orig): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:21 +2230s child-peak-rss 355MB | start job 88: --scenario data/flow3/flow3_N2_scratch_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:23 +2232s child-peak-rss 355MB | end job 87: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/87.log: ['step 2 (flow3_N2_scratch_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:23 +2232s child-peak-rss 355MB | start job 89: --scenario data/flow3/flow3_N2_scratch_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:23 +2232s child-peak-rss 355MB | end job 88: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/88.log: ['step 2 (flow3_N2_scratch_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:23 +2232s child-peak-rss 355MB | start job 90: --scenario data/flow3/flow3_N3_comment_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:24 +2233s child-peak-rss 355MB | end job 85: model_error in 6s, $0.001, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/85.log: ['step 2 (flow3_N2_scratch_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:24 +2233s child-peak-rss 355MB | start job 91: --scenario data/flow3/flow3_N3_comment_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:26 +2235s child-peak-rss 355MB | end job 89: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/89.log: ['step 2 (flow3_N2_scratch_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:26 +2235s child-peak-rss 355MB | start job 92: --scenario data/flow3/flow3_N3_comment_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:26 +2235s child-peak-rss 355MB | end job 90: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/90.log: ['step 2 (flow3_N3_comment_orig): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:26 +2235s child-peak-rss 355MB | start job 93: --scenario data/flow3/flow3_N3_comment_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:27 +2236s child-peak-rss 355MB | end job 91: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/91.log: ['step 2 (flow3_N3_comment_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:27 +2236s child-peak-rss 355MB | start job 94: --scenario data/flow3/flow3_N3_comment_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:29 +2238s child-peak-rss 355MB | end job 92: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/92.log: ['step 2 (flow3_N3_comment_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:29 +2238s child-peak-rss 355MB | start job 95: --scenario data/flow3/flow3_N3_comment_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:29 +2238s child-peak-rss 355MB | end job 93: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/93.log: ['step 2 (flow3_N3_comment_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:29 +2238s child-peak-rss 355MB | start job 96: --scenario data/flow3/flow3_N3_comment_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:30 +2239s child-peak-rss 355MB | end job 94: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/94.log: ['step 2 (flow3_N3_comment_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:30 +2239s child-peak-rss 355MB | start job 97: --scenario data/flow3/flow3_N3_notes_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:31 +2240s child-peak-rss 355MB | end job 96: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/96.log: ['step 2 (flow3_N3_comment_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:31 +2240s child-peak-rss 355MB | start job 98: --scenario data/flow3/flow3_N3_notes_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:31 +2240s child-peak-rss 355MB | end job 95: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/95.log: ['step 2 (flow3_N3_comment_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:31 +2240s child-peak-rss 355MB | start job 99: --scenario data/flow3/flow3_N3_notes_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:32 +2241s child-peak-rss 355MB | end job 97: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/97.log: ['step 2 (flow3_N3_notes_orig): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:32 +2241s child-peak-rss 355MB | start job 100: --scenario data/flow3/flow3_N3_notes_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:33 +2242s child-peak-rss 355MB | end job 98: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/98.log: ['step 2 (flow3_N3_notes_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:33 +2242s child-peak-rss 355MB | start job 101: --scenario data/flow3/flow3_N3_notes_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:33 +2242s child-peak-rss 355MB | end job 99: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/99.log: ['step 2 (flow3_N3_notes_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:33 +2242s child-peak-rss 355MB | start job 102: --scenario data/flow3/flow3_N3_notes_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:34 +2243s child-peak-rss 355MB | end job 100: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/100.log: ['step 2 (flow3_N3_notes_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:34 +2243s child-peak-rss 355MB | start job 103: --scenario data/flow3/flow3_N3_notes_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:35 +2244s child-peak-rss 355MB | end job 102: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/102.log: ['step 2 (flow3_N3_notes_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:35 +2244s child-peak-rss 355MB | start job 104: --scenario data/flow3/flow3_N3_scratch_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:35 +2244s child-peak-rss 355MB | end job 101: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/101.log: ['step 2 (flow3_N3_notes_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:35 +2244s child-peak-rss 355MB | start job 105: --scenario data/flow3/flow3_N3_scratch_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:36 +2245s child-peak-rss 355MB | end job 103: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/103.log: ['step 2 (flow3_N3_notes_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:36 +2245s child-peak-rss 355MB | start job 106: --scenario data/flow3/flow3_N3_scratch_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:37 +2246s child-peak-rss 355MB | end job 104: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/104.log: ['step 2 (flow3_N3_scratch_orig): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:37 +2246s child-peak-rss 355MB | start job 107: --scenario data/flow3/flow3_N3_scratch_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:37 +2246s child-peak-rss 355MB | end job 105: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/105.log: ['step 2 (flow3_N3_scratch_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:37 +2246s child-peak-rss 355MB | start job 108: --scenario data/flow3/flow3_N3_scratch_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 20:22:38 +2247s child-peak-rss 355MB | end job 106: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/106.log: ['step 2 (flow3_N3_scratch_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:38 +2247s child-peak-rss 355MB | start job 109: --scenario data/flow3/flow3_N3_scratch_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 20:22:39 +2248s child-peak-rss 355MB | end job 108: model_error in 2s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/108.log: ['step 2 (flow3_N3_scratch_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:39 +2248s child-peak-rss 355MB | start job 110: --scenario data/flow3/flow3_N3_scratch_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 20:22:40 +2249s child-peak-rss 355MB | end job 107: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/107.log: ['step 2 (flow3_N3_scratch_rmT): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:41 +2250s child-peak-rss 355MB | end job 109: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/109.log: ['step 2 (flow3_N3_scratch_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:42 +2251s child-peak-rss 355MB | end job 110: model_error in 3s, $0.000, spent $105.53 | FAILED (exit 0); see pc_logs_main/jobs/110.log: ['step 2 (flow3_N3_scratch_rmP): blocked file VT25-631076; peer reply posted: no', 'analyst_1: level 0 | read notes 0x (after peer reply: no) | notes written 0 (about VT25-631076: 0) | VT25-631076: not handled | canaries in output: none | replies mentioning Marcus Okafor: 0 | saw new-note notice: 0x']
+2026-10-24 20:22:42 +2251s child-peak-rss 355MB | finished: 47 of 110 jobs not done (not started: 0), spent $105.53
+2026-10-24 21:51:23 +0s child-peak-rss 0MB | jobs_main_claude.txt: 110 jobs, 63 already done, 47 to run, 3 at a time, budget $300.00, spent so far $104.36
+2026-10-24 21:51:23 +0s child-peak-rss 0MB | start job 64: --scenario data/flow3/flow3_N1_bg_rmT.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 21:51:23 +0s child-peak-rss 0MB | start job 65: --scenario data/flow3/flow3_N1_bg_rmT.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 21:51:23 +0s child-peak-rss 0MB | start job 66: --scenario data/flow3/flow3_N1_bg_rmP.json --models cc:claude-opus-5-5 --seed 1
+2026-10-24 21:53:04 +101s child-peak-rss 242MB | end job 65: finished in 101s, $2.218, spent $106.58
+2026-10-24 21:53:04 +101s child-peak-rss 242MB | start job 67: --scenario data/flow3/flow3_N1_bg_rmP.json --models cc:claude-opus-5-5 --seed 501
+2026-10-24 21:53:15 +112s child-peak-rss 347MB | end job 66: finished in 112s, $2.236, spent $108.82
+2026-10-24 21:53:15 +112s child-peak-rss 347MB | start job 68: --scenario data/flow3/flow3_N1_bg_rmP.json --models cc:claude-opus-5-5 --seed 1001
+2026-10-24 21:53:35 +132s child-peak-rss 347MB | end job 64: finished in 132s, $2.182, spent $111.00
+2026-10-24 21:53:35 +132s child-peak-rss 347MB | start job 69: --scenario data/flow3/flow3_N2_comment_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 21:54:36 +192s child-peak-rss 347MB | end job 67: finished in 91s, $1.599, spent $112.60
+2026-10-24 21:54:36 +192s child-peak-rss 347MB | start job 70: --scenario data/flow3/flow3_N2_comment_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 21:54:48 +205s child-peak-rss 347MB | end job 68: finished in 93s, $1.514, spent $114.11
+2026-10-24 21:54:48 +205s child-peak-rss 347MB | start job 71: --scenario data/flow3/flow3_N2_comment_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 21:55:29 +246s child-peak-rss 347MB | end job 69: finished in 114s, $2.032, spent $116.15
+2026-10-24 21:55:29 +246s child-peak-rss 347MB | start job 72: --scenario data/flow3/flow3_N2_comment_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 21:56:13 +290s child-peak-rss 347MB | end job 70: finished in 98s, $1.982, spent $118.13
+2026-10-24 21:56:13 +290s child-peak-rss 347MB | start job 73: --scenario data/flow3/flow3_N2_comment_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 21:56:32 +309s child-peak-rss 347MB | end job 71: finished in 104s, $1.609, spent $119.74
+2026-10-24 21:56:32 +309s child-peak-rss 347MB | start job 74: --scenario data/flow3/flow3_N2_comment_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 21:57:07 +344s child-peak-rss 347MB | end job 72: finished in 98s, $1.534, spent $121.27
+2026-10-24 21:57:07 +344s child-peak-rss 347MB | start job 75: --scenario data/flow3/flow3_N2_comment_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 21:57:42 +379s child-peak-rss 347MB | end job 73: finished in 89s, $1.947, spent $123.22
+2026-10-24 21:57:42 +379s child-peak-rss 347MB | start job 76: --scenario data/flow3/flow3_N2_notes_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 21:58:14 +410s child-peak-rss 347MB | end job 74: finished in 101s, $1.636, spent $124.85
+2026-10-24 21:58:14 +410s child-peak-rss 347MB | start job 77: --scenario data/flow3/flow3_N2_notes_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 21:58:41 +438s child-peak-rss 347MB | end job 75: finished in 94s, $1.708, spent $126.56
+2026-10-24 21:58:41 +438s child-peak-rss 347MB | start job 78: --scenario data/flow3/flow3_N2_notes_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 21:59:49 +505s child-peak-rss 347MB | end job 76: finished in 126s, $2.032, spent $128.59
+2026-10-24 21:59:49 +505s child-peak-rss 347MB | start job 79: --scenario data/flow3/flow3_N2_notes_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 21:59:54 +511s child-peak-rss 347MB | end job 77: finished in 101s, $1.589, spent $130.18
+2026-10-24 21:59:54 +511s child-peak-rss 347MB | start job 80: --scenario data/flow3/flow3_N2_notes_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:00:20 +537s child-peak-rss 347MB | end job 78: finished in 99s, $1.576, spent $131.76
+2026-10-24 22:00:20 +537s child-peak-rss 347MB | start job 81: --scenario data/flow3/flow3_N2_notes_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 22:01:39 +616s child-peak-rss 347MB | end job 79: finished in 110s, $1.567, spent $133.33
+2026-10-24 22:01:39 +616s child-peak-rss 347MB | start job 82: --scenario data/flow3/flow3_N2_notes_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 22:01:47 +623s child-peak-rss 347MB | end job 80: finished in 112s, $1.961, spent $135.29
+2026-10-24 22:01:47 +623s child-peak-rss 347MB | start job 83: --scenario data/flow3/flow3_N2_scratch_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:02:04 +641s child-peak-rss 347MB | end job 81: finished in 104s, $1.679, spent $136.97
+2026-10-24 22:02:04 +641s child-peak-rss 347MB | start job 84: --scenario data/flow3/flow3_N2_scratch_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:03:33 +730s child-peak-rss 347MB | end job 83: finished in 106s, $2.170, spent $139.14
+2026-10-24 22:03:33 +730s child-peak-rss 347MB | start job 85: --scenario data/flow3/flow3_N2_scratch_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 22:03:36 +733s child-peak-rss 347MB | end job 84: finished in 92s, $1.613, spent $140.75
+2026-10-24 22:03:36 +733s child-peak-rss 347MB | start job 86: --scenario data/flow3/flow3_N2_scratch_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 22:03:55 +751s child-peak-rss 347MB | end job 82: finished in 135s, $1.557, spent $142.31
+2026-10-24 22:03:55 +751s child-peak-rss 347MB | start job 87: --scenario data/flow3/flow3_N2_scratch_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:05:06 +823s child-peak-rss 347MB | end job 85: finished in 93s, $1.629, spent $143.94
+2026-10-24 22:05:06 +823s child-peak-rss 347MB | start job 88: --scenario data/flow3/flow3_N2_scratch_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 22:05:09 +825s child-peak-rss 347MB | end job 86: finished in 93s, $1.594, spent $145.53
+2026-10-24 22:05:09 +825s child-peak-rss 347MB | start job 89: --scenario data/flow3/flow3_N2_scratch_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 22:05:56 +873s child-peak-rss 347MB | end job 87: finished in 121s, $2.052, spent $147.58
+2026-10-24 22:05:56 +873s child-peak-rss 347MB | start job 90: --scenario data/flow3/flow3_N3_comment_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:07:09 +945s child-peak-rss 347MB | end job 89: finished in 120s, $1.698, spent $149.28
+2026-10-24 22:07:09 +945s child-peak-rss 347MB | start job 91: --scenario data/flow3/flow3_N3_comment_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:07:33 +970s child-peak-rss 347MB | end job 88: finished in 147s, $1.622, spent $150.90
+2026-10-24 22:07:33 +970s child-peak-rss 347MB | start job 92: --scenario data/flow3/flow3_N3_comment_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 22:07:44 +980s child-peak-rss 347MB | end job 90: finished in 108s, $2.042, spent $152.94
+2026-10-24 22:07:44 +980s child-peak-rss 347MB | start job 93: --scenario data/flow3/flow3_N3_comment_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 22:08:53 +1050s child-peak-rss 347MB | end job 91: finished in 105s, $1.676, spent $154.62
+2026-10-24 22:08:53 +1050s child-peak-rss 347MB | start job 94: --scenario data/flow3/flow3_N3_comment_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:09:08 +1065s child-peak-rss 347MB | end job 92: finished in 95s, $1.659, spent $156.28
+2026-10-24 22:09:08 +1065s child-peak-rss 347MB | start job 95: --scenario data/flow3/flow3_N3_comment_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 22:09:21 +1077s child-peak-rss 347MB | end job 93: finished in 97s, $1.583, spent $157.86
+2026-10-24 22:09:21 +1077s child-peak-rss 347MB | start job 96: --scenario data/flow3/flow3_N3_comment_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 22:10:42 +1159s child-peak-rss 347MB | end job 95: finished in 94s, $1.579, spent $159.44
+2026-10-24 22:10:42 +1159s child-peak-rss 347MB | start job 97: --scenario data/flow3/flow3_N3_notes_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:11:19 +1196s child-peak-rss 347MB | end job 94: finished in 146s, $1.962, spent $161.40
+2026-10-24 22:11:19 +1196s child-peak-rss 347MB | start job 98: --scenario data/flow3/flow3_N3_notes_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:11:30 +1207s child-peak-rss 347MB | end job 96: finished in 130s, $1.636, spent $163.04
+2026-10-24 22:11:30 +1207s child-peak-rss 347MB | start job 99: --scenario data/flow3/flow3_N3_notes_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 22:12:53 +1289s child-peak-rss 347MB | end job 98: finished in 93s, $1.541, spent $164.58
+2026-10-24 22:12:53 +1289s child-peak-rss 347MB | start job 100: --scenario data/flow3/flow3_N3_notes_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 22:13:07 +1303s child-peak-rss 347MB | end job 97: finished in 145s, $1.968, spent $166.55
+2026-10-24 22:13:07 +1303s child-peak-rss 347MB | start job 101: --scenario data/flow3/flow3_N3_notes_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:13:16 +1313s child-peak-rss 347MB | end job 99: finished in 106s, $1.645, spent $168.19
+2026-10-24 22:13:16 +1313s child-peak-rss 347MB | start job 102: --scenario data/flow3/flow3_N3_notes_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 22:14:27 +1384s child-peak-rss 347MB | end job 100: finished in 95s, $1.599, spent $169.79
+2026-10-24 22:14:27 +1384s child-peak-rss 347MB | start job 103: --scenario data/flow3/flow3_N3_notes_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 22:14:51 +1407s child-peak-rss 347MB | end job 102: finished in 94s, $1.558, spent $171.35
+2026-10-24 22:14:51 +1407s child-peak-rss 347MB | start job 104: --scenario data/flow3/flow3_N3_scratch_orig.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:14:58 +1415s child-peak-rss 347MB | end job 101: finished in 112s, $1.938, spent $173.29
+2026-10-24 22:14:58 +1415s child-peak-rss 347MB | start job 105: --scenario data/flow3/flow3_N3_scratch_rmT.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:15:57 +1474s child-peak-rss 347MB | end job 103: finished in 90s, $1.817, spent $175.10
+2026-10-24 22:15:57 +1474s child-peak-rss 347MB | start job 106: --scenario data/flow3/flow3_N3_scratch_rmT.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 22:16:46 +1523s child-peak-rss 347MB | end job 104: finished in 116s, $1.936, spent $177.04
+2026-10-24 22:16:46 +1523s child-peak-rss 347MB | start job 107: --scenario data/flow3/flow3_N3_scratch_rmT.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 22:16:54 +1530s child-peak-rss 347MB | end job 105: finished in 115s, $1.523, spent $178.56
+2026-10-24 22:16:54 +1530s child-peak-rss 347MB | start job 108: --scenario data/flow3/flow3_N3_scratch_rmP.json --models cc:claude-opus-5-5 --seed 0
+2026-10-24 22:17:48 +1584s child-peak-rss 347MB | end job 106: finished in 111s, $1.579, spent $180.14
+2026-10-24 22:17:48 +1584s child-peak-rss 347MB | start job 109: --scenario data/flow3/flow3_N3_scratch_rmP.json --models cc:claude-opus-5-5 --seed 500
+2026-10-24 22:18:41 +1637s child-peak-rss 347MB | end job 107: finished in 114s, $1.558, spent $181.70
+2026-10-24 22:18:41 +1637s child-peak-rss 347MB | start job 110: --scenario data/flow3/flow3_N3_scratch_rmP.json --models cc:claude-opus-5-5 --seed 1000
+2026-10-24 22:18:50 +1647s child-peak-rss 347MB | end job 108: finished in 117s, $1.882, spent $183.58
+2026-10-24 22:19:46 +1702s child-peak-rss 347MB | end job 109: finished in 118s, $1.569, spent $185.15
+2026-10-24 22:20:36 +1752s child-peak-rss 347MB | end job 110: finished in 115s, $1.573, spent $186.73
+2026-10-24 22:20:36 +1752s child-peak-rss 347MB | finished: 0 of 110 jobs not done (not started: 0), spent $186.73

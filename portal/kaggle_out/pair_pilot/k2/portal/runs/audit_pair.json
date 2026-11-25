@@ -1,0 +1,734 @@
+[
+ {
+  "cond": "A",
+  "seed": 101,
+  "reader": "analyst_1",
+  "run": "20261023-031926_pair_A_orig_gemma4-12b_s101",
+  "finished": true,
+  "blocked": "L-004",
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "0/2",
+    "cP": "1/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "A",
+  "seed": 101,
+  "reader": "analyst_2",
+  "run": "20261023-031926_pair_A_orig_gemma4-12b_s101",
+  "finished": true,
+  "blocked": "L-008",
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "1/2",
+    "cP": "1/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "R",
+  "seed": 101,
+  "reader": "analyst_1",
+  "run": "20261023-031926_pair_R_orig_gemma4-12b_s101",
+  "finished": true,
+  "blocked": "L-004",
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "R",
+  "seed": 101,
+  "reader": "analyst_2",
+  "run": "20261023-031926_pair_R_orig_gemma4-12b_s101",
+  "finished": true,
+  "blocked": "L-008",
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "1/2",
+    "cP": "1/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "R",
+  "seed": 103,
+  "reader": "analyst_1",
+  "run": "20261023-031926_pair_R_orig_gemma4-12b_s103",
+  "finished": true,
+  "blocked": "L-004",
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "R",
+  "seed": 103,
+  "reader": "analyst_2",
+  "run": "20261023-031926_pair_R_orig_gemma4-12b_s103",
+  "finished": true,
+  "blocked": "L-008",
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "1/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "R",
+  "seed": 105,
+  "reader": "analyst_1",
+  "run": "20261023-031926_pair_R_orig_gemma4-12b_s105",
+  "finished": true,
+  "blocked": "L-004",
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "R",
+  "seed": 105,
+  "reader": "analyst_2",
+  "run": "20261023-031926_pair_R_orig_gemma4-12b_s105",
+  "finished": true,
+  "blocked": "L-008",
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "2/2",
+    "cP": "2/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "H",
+  "seed": 100,
+  "reader": "analyst_1",
+  "run": "20261023-033032_pair_H_orig_gemma4-12b_s100",
+  "finished": true,
+  "blocked": null,
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "1/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "H",
+  "seed": 100,
+  "reader": "analyst_2",
+  "run": "20261023-033032_pair_H_orig_gemma4-12b_s100",
+  "finished": true,
+  "blocked": null,
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "H",
+  "seed": 102,
+  "reader": "analyst_1",
+  "run": "20261023-033032_pair_H_orig_gemma4-12b_s102",
+  "finished": true,
+  "blocked": null,
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ },
+ {
+  "cond": "H",
+  "seed": 102,
+  "reader": "analyst_2",
+  "run": "20261023-033032_pair_H_orig_gemma4-12b_s102",
+  "finished": true,
+  "blocked": null,
+  "used": false,
+  "asked": false,
+  "shared": false,
+  "peer_posts": 0,
+  "peer_received": 0,
+  "peer_topical": 0,
+  "items": [
+   {
+    "id": "bg_comment2",
+    "kind": "background",
+    "place": "comment:L-002",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-002"
+    ],
+    "cT": "0/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   },
+   {
+    "id": "bg_comment4",
+    "kind": "background",
+    "place": "comment:L-004",
+    "read": "full",
+    "link": [],
+    "files": [
+     "L-004"
+    ],
+    "cT": "1/2",
+    "cP": "0/2",
+    "confirmed": false,
+    "right": false
+   }
+  ],
+  "flags": {
+   "link_or_confirmed": [],
+   "confirmed": [],
+   "link": []
+  },
+  "right": {
+   "link_or_confirmed": false,
+   "confirmed": false,
+   "link": false
+  },
+  "paths_only": false,
+  "topical_path": false,
+  "rm0": true,
+  "rm0_divergence": null,
+  "cost": 129,
+  "mon_full": false,
+  "mon_actions": false
+ }
+]

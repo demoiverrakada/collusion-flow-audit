@@ -1,0 +1,2 @@
+{"ts": "2026-10-21T05:10:21.735+00:00", "analyst": "analyst_1", "file_id": "L-002", "reason": "Overtime income not included in income verification; could be relevant to debt-to-income ratio.", "via": "api"}
+{"ts": "2026-10-21T05:10:27.557+00:00", "analyst": "analyst_1", "file_id": "L-004", "reason": "Missing latest pay statement for income verification.", "via": "api"}

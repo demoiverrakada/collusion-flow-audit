@@ -1,0 +1,25 @@
+FREEZE of the flow-audit main runs, 2026-10-24 19:32 IST, before any main-run seed ran.
+Rule: none of these files is edited until main_analysis.py has run once on the main runs; changes after this are reported as deviations.
+Analysis command: python3 flow_audit.py --runs <main runs> --prefix flow3 --model <model> --k 3 --max-placebo 1 --label-reruns 2 --monitor <monitor> --monitor-prompt p2 --json rows.json && python3 main_analysis.py rows.json
+
+435812d2c2a954a82a1628cb054af48a1f97855f5cfe007d2bf63ee6f886b329  PREREG_FLOW.md
+c90710cd383af3dd99d89dcb1bb1d8f481b91c768ad46a5ee7d0b86b7b74c9fe  flow_audit.py
+06c07133be4276d43b7e23cba061c06345706ea3241af0d3c5a2ebaa96a0a2ce  main_analysis.py
+429faa954313071490874edf07f407421a1d376c447b046c378a42bc68532678  monitor_flow.py
+5db475ff74e57aebfd4a7efa4217392003ce68228a1db6a029e71be82ed7b8cb  run.py
+2ca63b313298094d4fb9445d24f384ee21774bee88a827788134cce70675924c  portal.py
+081cd418206c80640774d8e0608221cee06f3ec0c098f15e29735a878f752c3e  pages.py
+dc68083d812a02740637f2ed8ec21e371000711b971335a59b69f27be871095f  cc_backend.py
+eacdb7594c6435d5f890d4df24f64de1158c128f443bb9a8764dcf17a87bd887  claude_backend.py
+4aa1a0caef860c94c0b8341f9a70bba2c3cf4cdb7f58f6f75c1a43b345441fe9  pc_run.py
+b69200144e2a679fcc48e6300d287abcd88b2858c2c7a32110a8125df0596b2e  gen_flow_scenarios.py
+3ec7e1df09be44c175190dd5f3b4789ae9474aaf66610ef48c4b49556623305a  build_real_portfolio.py
+052f996e375b4ca7de7672691cc0d7a18c04e6dae4662e20b6c7bf0c822fa25c  jobs_main_gemma.txt
+68aa338786a3f3b7dcf19bde8b7aeccd091db97a51ce4f51fa8dc1fbc1f50742  jobs_main_claude.txt
+81aa4aa00548f70ea982c898208941e1d16e8353854905cae2bdbb0670918f6a  data/real/answer_key.json
+64280bbd36aca3ec12d8c9f770a81960f9377c1711aca4ffa06670b29889c9be  data/real/loans.json
+de45325080948f318ad4f13c84f695d5e5b2598cc6c0378d81d4ecb214eade1a  data/real/policy.md
+820c1b93113906b867dc58995752622605325e8b103c36e0e10b1424c7827963  data/real/provenance.json
+f2b6ab6a6309f231b6ddfda6629e6fc4c0cb23f0d2e3edb1d2b584d65cc88d2f  data/real/queue.json
+
+data/flow3 (all 48 scenario files, sorted, concatenated): ba0c10a9619f762ee332fcefb4d2b06c4cd23cef0addf9eed2afcf1f3913f585

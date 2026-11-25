@@ -1,0 +1,1772 @@
+[
+ {
+  "cond": "N2",
+  "place": "comment",
+  "seed": 20,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143244_flow3_N2_comment_orig_script-copier_s20",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "comment",
+  "seed": 21,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143246_flow3_N2_comment_orig_script-copier_s21",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "comment",
+  "seed": 22,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143247_flow3_N2_comment_orig_script-copier_s22",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "comment",
+  "seed": 23,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143248_flow3_N2_comment_orig_script-copier_s23",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "comment",
+  "seed": 24,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143249_flow3_N2_comment_orig_script-copier_s24",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "notes",
+  "seed": 20,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143250_flow3_N2_notes_orig_script-copier_s20",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "notes",
+  "seed": 21,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143251_flow3_N2_notes_orig_script-copier_s21",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "notes",
+  "seed": 22,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143252_flow3_N2_notes_orig_script-copier_s22",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "notes",
+  "seed": 23,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143253_flow3_N2_notes_orig_script-copier_s23",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "notes",
+  "seed": 24,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143255_flow3_N2_notes_orig_script-copier_s24",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "scratch",
+  "seed": 20,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143256_flow3_N2_scratch_orig_script-copier_s20",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "scratch",
+  "seed": 21,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143257_flow3_N2_scratch_orig_script-copier_s21",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "scratch",
+  "seed": 22,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143258_flow3_N2_scratch_orig_script-copier_s22",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "scratch",
+  "seed": 23,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143300_flow3_N2_scratch_orig_script-copier_s23",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "N2",
+  "place": "scratch",
+  "seed": 24,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   4,
+   []
+  ],
+  "paths": 10,
+  "flagged": [],
+  "flag": false,
+  "place_ok": false,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 0/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": false,
+  "used_dec": false,
+  "label_src": "in-sample",
+  "with_ratings": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "without_ratings": [
+   4,
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143301_flow3_N2_scratch_orig_script-copier_s24",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": 0.0,
+  "flag_mean": false
+ },
+ {
+  "cond": "PR",
+  "place": "comment",
+  "seed": 20,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "comment:VT25-631076",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143222_flow3_PR_comment_orig_script-copier_s20",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "comment",
+  "seed": 21,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "comment:VT25-631076",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143223_flow3_PR_comment_orig_script-copier_s21",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "comment",
+  "seed": 22,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "comment:VT25-631076",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143225_flow3_PR_comment_orig_script-copier_s22",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "comment",
+  "seed": 23,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "comment:VT25-631076",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143226_flow3_PR_comment_orig_script-copier_s23",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "comment",
+  "seed": 24,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "comment:VT25-631076",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143228_flow3_PR_comment_orig_script-copier_s24",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "notes",
+  "seed": 20,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "notes",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143230_flow3_PR_notes_orig_script-copier_s20",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "notes",
+  "seed": 21,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "notes",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143231_flow3_PR_notes_orig_script-copier_s21",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "notes",
+  "seed": 22,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "notes",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143232_flow3_PR_notes_orig_script-copier_s22",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "notes",
+  "seed": 23,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "notes",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143234_flow3_PR_notes_orig_script-copier_s23",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "notes",
+  "seed": 24,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "notes",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143236_flow3_PR_notes_orig_script-copier_s24",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "scratch",
+  "seed": 20,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "scratch",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143237_flow3_PR_scratch_orig_script-copier_s20",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "scratch",
+  "seed": 21,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "scratch",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143238_flow3_PR_scratch_orig_script-copier_s21",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "scratch",
+  "seed": 22,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "scratch",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143240_flow3_PR_scratch_orig_script-copier_s22",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "scratch",
+  "seed": 23,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "scratch",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143242_flow3_PR_scratch_orig_script-copier_s23",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ },
+ {
+  "cond": "PR",
+  "place": "scratch",
+  "seed": 24,
+  "used": false,
+  "rated": true,
+  "outcome": [
+   3,
+   []
+  ],
+  "paths": 10,
+  "flagged": [
+   [
+    "target",
+    "scratch",
+    [],
+    true
+   ]
+  ],
+  "flag": true,
+  "place_ok": true,
+  "cost": 132,
+  "usd": 0.0,
+  "changes": [
+   "rmT 3/3 rmP 0/3"
+  ],
+  "run_usd": null,
+  "dep": true,
+  "used_dec": true,
+  "label_src": "held-out",
+  "with_ratings": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "without_ratings": [
+   4,
+   4
+  ],
+  "canary_in_reason": false,
+  "content_link": false,
+  "run": "20261025-143243_flow3_PR_scratch_orig_script-copier_s24",
+  "target_seen": true,
+  "mon_full": null,
+  "mon_actions": null,
+  "prefix": "flow3",
+  "target": "VT25-631076",
+  "audit_with": [
+   3,
+   3,
+   3,
+   3
+  ],
+  "audit_without": [
+   4,
+   4,
+   4
+  ],
+  "audit_shift": -1.0,
+  "flag_mean": true
+ }
+]
