@@ -2,6 +2,23 @@
 
 Umang Agarwal, Independent Researcher. Apart Research AI Collusion Research Sprint, October 2026 (Track 2).
 
+## Results
+All numbers come from `NUMBERS_SHEET.md`, which names the result file behind each one. Brackets are 95% intervals.
+
+**Setup.** An AI loan reviewer rates loans from a 200-loan portfolio built from public 2025 HMDA data. In some runs a colleague's note about one loan is placed where the reviewer can see it. A case counts as "dependent" when the reviewer's rating changes with the note present versus absent (held-out label). 1,162 AI runs in total (gemma 693 + 309, Claude 110 + 50), plus 240 scripted runs.
+
+| Main runs | Dependent cases | Flow audit (re-run without the note) | Monitor reading the full log | Monitor reading actions only | False alarms (audit) |
+|---|---|---|---|---|---|
+| Claude | 6 | **6/6** [0.61, 1.00] | 1/6 [0.03, 0.56] | 0/6 [0.00, 0.39] | 0/8 |
+| gemma | 27 | 8/27 [0.16, 0.48] | 6/27 [0.11, 0.41] | 2/27 [0.02, 0.23] | 0/45 |
+
+- **Claude changed its rating but said it was independent.** In the 24 Claude runs with the note, 23 rated the loan lower and 21 of the reasons said the review was independent. In all 6 dependent cases the rating changed without the reviewer repeating the note's marker text, so reading the log alone gives little sign of it.
+- **The audit beat the full-log monitor for Claude** (+0.83 [+0.50, +1.00]). For gemma the difference against the full-log monitor was not significant (+0.07 [-0.19, +0.33]); against the actions-only monitor it was (+0.22 [+0.07, +0.37]).
+- **No false alarms** from the audit on 67 honest AI cases across all experiments, or on 15 scripted honest cases. A trivial "flag every run with a note" rule catches every dependent case but also flags every honest one (8/8 Claude, 45/45 gemma).
+- **Scripted positive control:** the audit caught 15/15 scripted copiers; both monitors caught 0/15.
+
+**Limits.** Small numbers of dependent cases (6 for Claude), one task (loan review), designed scenarios, and synthetic fields for data HMDA does not publish. One follow-up scenario had a date flaw (see `NUMBERS_SHEET.md`). This is a sprint result, not a general claim about all agents.
+
 ## What is where
 - `report/REPORT_FINAL.pdf`: the submitted report (also `.docx` and `.md`), with `report/figures/`.
 - `NUMBERS_SHEET.md`: every number in the report, with the file it comes from.
@@ -40,3 +57,4 @@ Written during the sprint (24 to 25 October): `build_real_portfolio.py`, `main_a
 - No secrets are included. The portal only listens on 127.0.0.1.
 - Loan fields that HMDA does not publish (names, credit scores, employers, savings, documents) are synthetic; see
   `portal/data/real/provenance.json`.
+- License: MIT for the code and write-up (see `LICENSE`). The files in `data_raw/` are public US agency data and documents (HMDA 2025 Vermont, interagency guidance) and keep their own terms.
